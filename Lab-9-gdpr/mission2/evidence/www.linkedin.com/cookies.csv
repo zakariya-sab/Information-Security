@@ -1,0 +1,4 @@
+name,domain,path,party,type,expires_utc,remaining_days,value_length,secure,http_only,same_site
+__cf_bm,.linkedin.com,/,first,persistent,2026-11-26T10:01:58.696885+00:00,0.020663766342180746,199,True,True,None
+bcookie,.linkedin.com,/,first,persistent,2027-11-26T09:31:58.735221+00:00,364.99983087671023,42,True,False,None
+bscookie,.www.linkedin.com,/,first,persistent,2027-11-26T09:31:58.735302+00:00,364.99983087764844,88,True,True,None

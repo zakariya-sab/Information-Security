@@ -1,0 +1,12 @@
+name,domain,path,party,type,expires_utc,remaining_days,value_length,secure,http_only,same_site
+_GRECAPTCHA,www.google.com,/recaptcha,third,persistent,2027-05-25T09:33:20.652924+00:00,179.99983188909513,89,True,True,None
+sbjs_migrations,.css-tricks.com,/,first,session,,,17,False,False,Lax
+sbjs_current_add,.css-tricks.com,/,first,session,,,99,False,False,Lax
+sbjs_first_add,.css-tricks.com,/,first,session,,,99,False,False,Lax
+sbjs_current,.css-tricks.com,/,first,session,,,238,False,False,Lax
+sbjs_first,.css-tricks.com,/,first,session,,,238,False,False,Lax
+sbjs_udata,.css-tricks.com,/,first,session,,,197,False,False,Lax
+sbjs_session,.css-tricks.com,/,first,persistent,2026-11-26T10:03:20+00:00,0.02065766543701843,53,False,False,Lax
+tk_ai,.css-tricks.com,/,first,persistent,2027-12-31T09:33:20.222030+00:00,399.9998269018945,26,False,False,Lax
+_ga_EEX80MK213,.css-tricks.com,/,first,persistent,2027-12-31T09:33:20.476142+00:00,399.99982984300567,45,False,False,Lax
+_ga,.css-tricks.com,/,first,persistent,2027-12-31T09:33:20.476442+00:00,399.9998298464798,26,False,False,Lax

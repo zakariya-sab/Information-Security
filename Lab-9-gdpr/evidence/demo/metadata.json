@@ -1,0 +1,27 @@
+{
+  "browser": "chromium",
+  "browser_version": "159.0.8154.6",
+  "playwright_version": "1.65.2",
+  "tldextract_version": "5.4.0",
+  "psl": "tldextract bundled snapshot, private suffixes included",
+  "headless": true,
+  "locale": "en-US",
+  "timezone": "Africa/Casablanca",
+  "viewport": [
+    1365,
+    768
+  ],
+  "wait_after_domcontentloaded_seconds": 5,
+  "fresh_context": true,
+  "service_workers": "blocked",
+  "consent_action": "none",
+  "login": false,
+  "errors": [],
+  "limitations": [
+    "Requests are observed attempts, not proof of transmission.",
+    "Cookie lifetimes are remaining lifetimes at collection.",
+    "Stored cookies do not capture all attempted writes.",
+    "Tracker matching is not yet configured; null does not mean zero.",
+    "Cookie values and raw POST bodies are omitted; URLs may contain identifiers."
+  ]
+}

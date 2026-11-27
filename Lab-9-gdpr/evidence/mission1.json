@@ -1,0 +1,21 @@
+{
+    "website": "https://example.com/",
+    "collected_at_utc": "2026-11-26T09:22:43.063301+00:00",
+    "total_requests": 2,
+    "first_party_requests": 2,
+    "third_party_requests": 0,
+    "total_cookies": 0,
+    "requests": [
+        {
+            "url": "https://example.com/",
+            "method": "GET",
+            "party": "first-party"
+        },
+        {
+            "url": "https://example.com/s.js",
+            "method": "GET",
+            "party": "first-party"
+        }
+    ],
+    "cookies": []
+}

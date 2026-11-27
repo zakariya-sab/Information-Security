@@ -1,0 +1,15 @@
+name,domain,path,party,type,expires_utc,remaining_days,value_length,secure,http_only,same_site
+ClientId,outlook.office.com,/,third,persistent,2027-11-26T09:33:03.257858+00:00,364.9998176787407,32,True,False,None
+ClientId,outlook.cloud.microsoft,/,third,persistent,2027-11-26T09:33:04.496898+00:00,364.99983201948027,32,True,False,None
+msal.cache.encryption,outlook.cloud.microsoft,/,third,session,,,123,True,False,None
+x-ms-gateway-slice,login.microsoftonline.com,/,first,session,,,6,True,True,None
+stsservicecookie,login.microsoftonline.com,/,first,session,,,6,True,True,None
+buid,login.microsoftonline.com,/,first,persistent,2026-12-26T09:33:04.665013+00:00,29.999833965257363,803,True,True,None
+esctx,.login.microsoftonline.com,/,first,session,,,811,True,True,None
+esctx-Ld2o9ypqusk,.login.microsoftonline.com,/,first,persistent,2026-11-26T09:58:04.665132+00:00,0.017195077745450867,767,True,True,None
+fpc,login.microsoftonline.com,/,first,persistent,2026-12-26T09:33:04.665168+00:00,29.99983396705102,44,True,True,None
+MC1,.microsoft.com,/,third,persistent,2027-11-26T09:33:05.682460+00:00,364.99984574126427,96,True,False,None
+MS0,.microsoft.com,/,third,persistent,2026-11-26T10:03:05.682512+00:00,0.02067907519914486,32,True,False,None
+brcap,.login.microsoftonline.com,/,first,persistent,2027-12-21T09:33:06+00:00,389.9998494164949,1,True,False,None
+uaid,.login.live.com,/,third,session,,,32,True,True,None
+MSPRequ,.login.live.com,/,third,session,,,23,True,True,None

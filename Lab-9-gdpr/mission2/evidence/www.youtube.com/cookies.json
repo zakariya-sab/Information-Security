@@ -1,0 +1,93 @@
+[
+  {
+    "name": "__Secure-YNID",
+    "domain": ".youtube.com",
+    "path": "/",
+    "party": "first",
+    "type": "persistent",
+    "expires_utc": "2027-05-25T09:32:14.004269+00:00",
+    "remaining_days": 179.99982076261054,
+    "value_length": 302,
+    "secure": true,
+    "http_only": true,
+    "same_site": "None"
+  },
+  {
+    "name": "GPS",
+    "domain": ".youtube.com",
+    "path": "/",
+    "party": "first",
+    "type": "persistent",
+    "expires_utc": "2026-11-26T10:02:14.004359+00:00",
+    "remaining_days": 0.020654096986960482,
+    "value_length": 1,
+    "secure": true,
+    "http_only": true,
+    "same_site": "Lax"
+  },
+  {
+    "name": "YSC",
+    "domain": ".youtube.com",
+    "path": "/",
+    "party": "first",
+    "type": "session",
+    "expires_utc": "",
+    "remaining_days": null,
+    "value_length": 11,
+    "secure": true,
+    "http_only": true,
+    "same_site": "None"
+  },
+  {
+    "name": "VISITOR_INFO1_LIVE",
+    "domain": ".youtube.com",
+    "path": "/",
+    "party": "first",
+    "type": "persistent",
+    "expires_utc": "2027-05-25T09:32:14.004423+00:00",
+    "remaining_days": 179.99982076439318,
+    "value_length": 11,
+    "secure": true,
+    "http_only": true,
+    "same_site": "None"
+  },
+  {
+    "name": "VISITOR_PRIVACY_METADATA",
+    "domain": ".youtube.com",
+    "path": "/",
+    "party": "first",
+    "type": "persistent",
+    "expires_utc": "2027-05-25T09:32:14.004442+00:00",
+    "remaining_days": 179.99982076461393,
+    "value_length": 20,
+    "secure": true,
+    "http_only": true,
+    "same_site": "None"
+  },
+  {
+    "name": "__Secure-ROLLOUT_TOKEN",
+    "domain": ".youtube.com",
+    "path": "/",
+    "party": "first",
+    "type": "persistent",
+    "expires_utc": "2027-05-25T09:32:14.004462+00:00",
+    "remaining_days": 179.9998207648457,
+    "value_length": 44,
+    "secure": true,
+    "http_only": true,
+    "same_site": "None"
+  },
+  {
+    "name": "PREF",
+    "domain": ".youtube.com",
+    "path": "/",
+    "party": "first",
+    "type": "persistent",
+    "expires_utc": "2027-12-31T09:32:15.577254+00:00",
+    "remaining_days": 399.9998389684574,
+    "value_length": 20,
+    "secure": true,
+    "http_only": false,
+    "same_site": "Lax"
+  }
+]

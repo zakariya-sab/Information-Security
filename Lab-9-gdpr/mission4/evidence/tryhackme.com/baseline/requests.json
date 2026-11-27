@@ -1,0 +1,3173 @@
+[
+  {
+    "id": 1,
+    "time_utc": "2026-11-26T10:18:31.217847+00:00",
+    "url": "https://tryhackme.com/",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 2,
+    "time_utc": "2026-11-26T10:18:31.506694+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/introtocybersecurity.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 3,
+    "time_utc": "2026-11-26T10:18:31.507757+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/jrpenetrationtester.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 4,
+    "time_utc": "2026-11-26T10:18:31.508815+00:00",
+    "url": "https://assets.tryhackme.com/img/logo/tryhackme_logo_full.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 5,
+    "time_utc": "2026-11-26T10:18:31.509697+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/36nsoyr78bzbh.css",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 6,
+    "time_utc": "2026-11-26T10:18:31.510719+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2tet65ht3yuu3.css",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 7,
+    "time_utc": "2026-11-26T10:18:31.511726+00:00",
+    "url": "https://accounts.google.com/gsi/client",
+    "method": "GET",
+    "host": "accounts.google.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 8,
+    "time_utc": "2026-11-26T10:18:31.513162+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/SOCL1.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 9,
+    "time_utc": "2026-11-26T10:18:31.514054+00:00",
+    "url": "https://cdn-images.tryhackme.com/path-icons/aisecurity.webp",
+    "method": "GET",
+    "host": "cdn-images.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 10,
+    "time_utc": "2026-11-26T10:18:31.515038+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/presecurity.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 11,
+    "time_utc": "2026-11-26T10:18:31.515996+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/comptiapentest.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 12,
+    "time_utc": "2026-11-26T10:18:31.516932+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/offensivepentesting.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 13,
+    "time_utc": "2026-11-26T10:18:31.517855+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/advancedendpointinvestigations.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 14,
+    "time_utc": "2026-11-26T10:18:31.519413+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/azuresecurity.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 15,
+    "time_utc": "2026-11-26T10:18:31.520376+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/webapppentesting.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 16,
+    "time_utc": "2026-11-26T10:18:31.521265+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/web-application-red-teaming-learning.webp",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 17,
+    "time_utc": "2026-11-26T10:18:31.521997+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/redteaming.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 18,
+    "time_utc": "2026-11-26T10:18:31.522709+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/security-engineer.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 19,
+    "time_utc": "2026-11-26T10:18:31.523411+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/devsecops.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 20,
+    "time_utc": "2026-11-26T10:18:31.524193+00:00",
+    "url": "https://tryhackme.com/images/pngs/home/hands-on-video-poster.png",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 21,
+    "time_utc": "2026-11-26T10:18:31.524779+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3991ahzsxsp_6.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 22,
+    "time_utc": "2026-11-26T10:18:31.525481+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1537p60ml_5o4.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 23,
+    "time_utc": "2026-11-26T10:18:31.525948+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/39882mo5-03cj.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 24,
+    "time_utc": "2026-11-26T10:18:31.526339+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2ns0j1e8cqttl.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 25,
+    "time_utc": "2026-11-26T10:18:31.526685+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3omxrbhr5fnjk.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 26,
+    "time_utc": "2026-11-26T10:18:31.527059+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0w3nmrboybbpj.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 27,
+    "time_utc": "2026-11-26T10:18:31.527565+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3xqbv2uaek3fa.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 28,
+    "time_utc": "2026-11-26T10:18:31.527964+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1sjodfclegp_m.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 29,
+    "time_utc": "2026-11-26T10:18:31.528514+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0xhsl7nitzk20.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 30,
+    "time_utc": "2026-11-26T10:18:31.528931+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/327aypkkfh2d9.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 31,
+    "time_utc": "2026-11-26T10:18:31.529340+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/104vh3ild66w8.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 32,
+    "time_utc": "2026-11-26T10:18:31.529905+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0g_jlmusm4jai.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 33,
+    "time_utc": "2026-11-26T10:18:31.530323+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3f0aae8c9ygmx.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 34,
+    "time_utc": "2026-11-26T10:18:31.530713+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3jinox_jy5bje.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 35,
+    "time_utc": "2026-11-26T10:18:31.531136+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2a4t19ggv50zg.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 36,
+    "time_utc": "2026-11-26T10:18:31.531508+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/turbopack-41he43vef8x6o.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 37,
+    "time_utc": "2026-11-26T10:18:31.532118+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/31zk2kl-78cw3.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 38,
+    "time_utc": "2026-11-26T10:18:31.532510+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/30lywl5cjcc58.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 39,
+    "time_utc": "2026-11-26T10:18:31.532876+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0plov2b57mpm4.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 40,
+    "time_utc": "2026-11-26T10:18:31.533246+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1npipzva41odb.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 41,
+    "time_utc": "2026-11-26T10:18:31.533645+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/082imh6grf68k.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 42,
+    "time_utc": "2026-11-26T10:18:31.534005+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3fk7tb-n386y4.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 43,
+    "time_utc": "2026-11-26T10:18:31.534364+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3vo-5dhy-kdiy.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 44,
+    "time_utc": "2026-11-26T10:18:31.536036+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1r3u_net74cc3.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 45,
+    "time_utc": "2026-11-26T10:18:31.536479+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3z5yb1u8_fuqu.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 46,
+    "time_utc": "2026-11-26T10:18:31.536963+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1sfx--6j9g14t.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 47,
+    "time_utc": "2026-11-26T10:18:31.537422+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3kxtae3tpw2tx.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 48,
+    "time_utc": "2026-11-26T10:18:31.537782+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/367_v817fgb-i.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 49,
+    "time_utc": "2026-11-26T10:18:31.538158+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0wp8n4wxm6a2t.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 50,
+    "time_utc": "2026-11-26T10:18:31.538557+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2m52dw5biihzs.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 51,
+    "time_utc": "2026-11-26T10:18:31.538930+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/00rxiop-hvkn2.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 52,
+    "time_utc": "2026-11-26T10:18:31.539298+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2xy-wi615fdvt.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 53,
+    "time_utc": "2026-11-26T10:18:31.539817+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1uhiooh2p54yd.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 54,
+    "time_utc": "2026-11-26T10:18:31.540499+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0-bjznvqf95k5.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 55,
+    "time_utc": "2026-11-26T10:18:31.541277+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2353n0zpiwrv2.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 56,
+    "time_utc": "2026-11-26T10:18:31.542016+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1f_mv6v-t5c8c.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 57,
+    "time_utc": "2026-11-26T10:18:31.542809+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3ckpno8yvec65.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 58,
+    "time_utc": "2026-11-26T10:18:31.543570+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1q63-7zrbv_kl.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 59,
+    "time_utc": "2026-11-26T10:18:31.544368+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3kudc-qmxcczu.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 60,
+    "time_utc": "2026-11-26T10:18:31.545248+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3-nkozqmihnuj.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 61,
+    "time_utc": "2026-11-26T10:18:31.546031+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2y0snywf8qnt-.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 62,
+    "time_utc": "2026-11-26T10:18:31.546491+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1whs_4sqyejkp.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 63,
+    "time_utc": "2026-11-26T10:18:31.546901+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2urqvxhcql7vq.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 64,
+    "time_utc": "2026-11-26T10:18:31.547310+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1lwhmhrlryyqm.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 65,
+    "time_utc": "2026-11-26T10:18:31.547671+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2xopouf64fbha.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 66,
+    "time_utc": "2026-11-26T10:18:31.548024+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1eg7clmw75qny.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 67,
+    "time_utc": "2026-11-26T10:18:31.548400+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/00nj7rt303sx0.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 68,
+    "time_utc": "2026-11-26T10:18:31.548914+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1o9u5cf_zqibx.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 69,
+    "time_utc": "2026-11-26T10:18:31.549359+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0e8mj746qvrp5.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 70,
+    "time_utc": "2026-11-26T10:18:31.549742+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3nexv79v8-ow9.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 71,
+    "time_utc": "2026-11-26T10:18:31.550114+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2slkqw2ox4376.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 72,
+    "time_utc": "2026-11-26T10:18:31.550485+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1s__g2-kvt3k_.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 73,
+    "time_utc": "2026-11-26T10:18:31.550876+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/40889bmroa03q.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 74,
+    "time_utc": "2026-11-26T10:18:31.551251+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0f1h9726f5q49.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 75,
+    "time_utc": "2026-11-26T10:18:31.551715+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1f9szgchlcktp.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 76,
+    "time_utc": "2026-11-26T10:18:31.552118+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2l3r5smo4g0-j.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 77,
+    "time_utc": "2026-11-26T10:18:31.552503+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/34v4_1-clcv8u.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 78,
+    "time_utc": "2026-11-26T10:18:31.552893+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3w2--_26uz9nk.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 79,
+    "time_utc": "2026-11-26T10:18:31.553283+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3skfj4z0vcfb7.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 80,
+    "time_utc": "2026-11-26T10:18:31.553630+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3fvqo9phmou6c.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 81,
+    "time_utc": "2026-11-26T10:18:31.553995+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/34bl3fru8asnj.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 82,
+    "time_utc": "2026-11-26T10:18:31.554364+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0p0me9vqukgme.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 83,
+    "time_utc": "2026-11-26T10:18:31.554876+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2ug982_sxkn5x.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 84,
+    "time_utc": "2026-11-26T10:18:31.555276+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/33irq0858sgj8.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 85,
+    "time_utc": "2026-11-26T10:18:31.555639+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0v8f-fl0-yx67.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 86,
+    "time_utc": "2026-11-26T10:18:31.555978+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1b-6v92vv43gg.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 87,
+    "time_utc": "2026-11-26T10:18:31.556460+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2tqhcavi781t-.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 88,
+    "time_utc": "2026-11-26T10:18:31.556868+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/12zri4mdzhw2r.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 89,
+    "time_utc": "2026-11-26T10:18:31.557298+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/27i30l3lfk0bx.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 90,
+    "time_utc": "2026-11-26T10:18:31.557750+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0wontw7q_zg1o.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 91,
+    "time_utc": "2026-11-26T10:18:31.558137+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2_2hdwttgqaf-.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 92,
+    "time_utc": "2026-11-26T10:18:31.558674+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3njemtgyd06i7.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 93,
+    "time_utc": "2026-11-26T10:18:31.559058+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1dvtq_d-zdi8v.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 94,
+    "time_utc": "2026-11-26T10:18:31.559438+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1dmuykwsecxub.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 95,
+    "time_utc": "2026-11-26T10:18:31.559803+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3v7llspszia4u.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 96,
+    "time_utc": "2026-11-26T10:18:31.560170+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3nhsk07s4_sqj.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 97,
+    "time_utc": "2026-11-26T10:18:31.560520+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1bvx0khcw7n-9.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 98,
+    "time_utc": "2026-11-26T10:18:31.560913+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/37uwl7iblr1as.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 99,
+    "time_utc": "2026-11-26T10:18:31.561426+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3oa64-cndkiqq.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 100,
+    "time_utc": "2026-11-26T10:18:31.561805+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/34ab4362xf_sj.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 101,
+    "time_utc": "2026-11-26T10:18:31.562189+00:00",
+    "url": "https://tryhackme.com/images/pngs/home/hands-on-video-beginner-friendly.jpg",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 102,
+    "time_utc": "2026-11-26T10:18:31.562575+00:00",
+    "url": "https://tryhackme.com/images/pngs/home/hands-on-video-start-instantly.jpg",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 103,
+    "time_utc": "2026-11-26T10:18:31.562964+00:00",
+    "url": "https://tryhackme.com/images/pngs/home/networks.png",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 104,
+    "time_utc": "2026-11-26T10:18:31.566129+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/google.3tfavlb64rfd-.png",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 105,
+    "time_utc": "2026-11-26T10:18:31.566673+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/kpmg.2pfklw5-m8su3.png",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 106,
+    "time_utc": "2026-11-26T10:18:31.567150+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/accenture.1c7c75pzoksq2.png",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 107,
+    "time_utc": "2026-11-26T10:18:31.567519+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/huntress.1pu7hi_q3tdlz.svg",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 108,
+    "time_utc": "2026-11-26T10:18:31.567913+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/threatlocker-dark.39oqrdabkkhoi.svg",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 109,
+    "time_utc": "2026-11-26T10:18:31.667795+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/ubuntu-500-latin.3knvrtogj8zr7.woff2",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 110,
+    "time_utc": "2026-11-26T10:18:31.668897+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/source-sans-pro-400-latin.2a-lu201ul9w2.woff2",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 111,
+    "time_utc": "2026-11-26T10:18:31.669750+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/ubuntu-400-latin.3u8f3bc4k4u-w.woff2",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 112,
+    "time_utc": "2026-11-26T10:18:31.670339+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/source-sans-pro-700-latin.02c0f94espp25.woff2",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 113,
+    "time_utc": "2026-11-26T10:18:31.670824+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/source-sans-pro-600-latin.2gu1zp3sgvn9f.woff2",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 114,
+    "time_utc": "2026-11-26T10:18:31.671257+00:00",
+    "url": "https://tryhackme.com/images/pngs/home/hands-on-bg.png",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 115,
+    "time_utc": "2026-11-26T10:18:31.671635+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/source-sans-pro-400-italic-latin.07vrkqf5rijzf.woff2",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 116,
+    "time_utc": "2026-11-26T10:18:31.672049+00:00",
+    "url": "https://tryhackme.com/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Flearn-by-doing-icons.0x5vekf4xxa23.png&w=96&q=75",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 117,
+    "time_utc": "2026-11-26T10:18:31.673855+00:00",
+    "url": "https://tryhackme.com/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Fguided-learning-icons.2i_x3_gc2cduy.png&w=96&q=75",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 118,
+    "time_utc": "2026-11-26T10:18:31.674768+00:00",
+    "url": "https://tryhackme.com/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Freal-world-training-icons.2kxii6ke0z6hc.png&w=96&q=75",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 119,
+    "time_utc": "2026-11-26T10:18:31.675699+00:00",
+    "url": "https://tryhackme.com/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Fonline-on-demand-icons.0ftg_d0s7vxqj.png&w=96&q=75",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 120,
+    "time_utc": "2026-11-26T10:18:31.676550+00:00",
+    "url": "https://tryhackme.com/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Fengaging-fun-icons.062ci4_oiazgp.png&w=96&q=75",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 121,
+    "time_utc": "2026-11-26T10:18:31.677119+00:00",
+    "url": "https://tryhackme.com/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Fcost-effective-icons.1glzo4d4weqwq.png&w=96&q=75",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 122,
+    "time_utc": "2026-11-26T10:18:31.949569+00:00",
+    "url": "https://tryhackme.com/api/v2/auth/csrf",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 123,
+    "time_utc": "2026-11-26T10:18:31.950409+00:00",
+    "url": "https://googletagmanager.com/gtm.js?id=GTM-WPFM5LPL",
+    "method": "GET",
+    "host": "googletagmanager.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 124,
+    "time_utc": "2026-11-26T10:18:31.951263+00:00",
+    "url": "https://cdn.growthbook.io/api/features/sdk-v3oBJHwNrlwol8ia",
+    "method": "GET",
+    "host": "cdn.growthbook.io",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 125,
+    "time_utc": "2026-11-26T10:18:32.086832+00:00",
+    "url": "https://o4507096022450176.ingest.de.sentry.io/api/4507096429756496/envelope/?sentry_version=7&sentry_key=175180b5f191796714d2f9138c06c76a&sentry_client=sentry.javascript.react%2F10.75.3",
+    "method": "POST",
+    "host": "o4507096022450176.ingest.de.sentry.io",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "sentry.io",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "FunctionalSoftware"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "time_utc": "2026-11-26T10:18:32.087936+00:00",
+    "url": "https://o4507096022450176.ingest.de.sentry.io/api/4507096429756496/envelope/?sentry_version=7&sentry_key=175180b5f191796714d2f9138c06c76a&sentry_client=sentry.javascript.react%2F10.75.3",
+    "method": "POST",
+    "host": "o4507096022450176.ingest.de.sentry.io",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "sentry.io",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "FunctionalSoftware"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "time_utc": "2026-11-26T10:18:32.373454+00:00",
+    "url": "https://tryhackme.chilipiper.com/concierge-js/cjs/concierge.js",
+    "method": "GET",
+    "host": "tryhackme.chilipiper.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 128,
+    "time_utc": "2026-11-26T10:18:32.375042+00:00",
+    "url": "https://js.hsforms.net/forms/v2.js",
+    "method": "GET",
+    "host": "js.hsforms.net",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 129,
+    "time_utc": "2026-11-26T10:18:32.375988+00:00",
+    "url": "https://unpkg.com/@rive-app/canvas@2.25.3/rive.wasm",
+    "method": "GET",
+    "host": "unpkg.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 130,
+    "time_utc": "2026-11-26T10:18:32.376842+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/thinks.0yjivi0v64cyr.riv",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 131,
+    "time_utc": "2026-11-26T10:18:32.377624+00:00",
+    "url": "https://www.google.com/recaptcha/api.js?render=6Le6gAAtAAAAACVXwFBrsKRXaktfimRk35fxpIv4",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 132,
+    "time_utc": "2026-11-26T10:18:32.378368+00:00",
+    "url": "https://widget.intercom.io/widget/pgpbhph6",
+    "method": "GET",
+    "host": "widget.intercom.io",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 133,
+    "time_utc": "2026-11-26T10:18:32.379287+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/30oubn_s1eq5c.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 134,
+    "time_utc": "2026-11-26T10:18:32.380429+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2on2gxzz9ddbf.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 135,
+    "time_utc": "2026-11-26T10:18:32.381516+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/00j53t90i8w_6.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 136,
+    "time_utc": "2026-11-26T10:18:32.384687+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1bzj1a0je-f8_.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 137,
+    "time_utc": "2026-11-26T10:18:32.385838+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/01pwonrhz7926.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 138,
+    "time_utc": "2026-11-26T10:18:32.386675+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3ajwwum42irgf.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 139,
+    "time_utc": "2026-11-26T10:18:32.387605+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0nmmxc07gch-e.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 140,
+    "time_utc": "2026-11-26T10:18:32.388509+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/090cyd55regvh.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 141,
+    "time_utc": "2026-11-26T10:18:32.389311+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1f0d78o1f5-i1.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 142,
+    "time_utc": "2026-11-26T10:18:32.390074+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/1yljrgtgnlkec.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 143,
+    "time_utc": "2026-11-26T10:18:32.390812+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/3v7wwy7lhrwio.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 144,
+    "time_utc": "2026-11-26T10:18:32.391523+00:00",
+    "url": "https://tryhackme.com/api/v2/sales",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 145,
+    "time_utc": "2026-11-26T10:18:32.392630+00:00",
+    "url": "https://tryhackme.com/api/v2/users/country",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 146,
+    "time_utc": "2026-11-26T10:18:32.398158+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/0rnx_l17bxljq.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 147,
+    "time_utc": "2026-11-26T10:18:32.399099+00:00",
+    "url": "https://tryhackme.com/api/v2/ticketing-events/landing-page-config?pageUrl=adventofcyber26",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 148,
+    "time_utc": "2026-11-26T10:18:32.399964+00:00",
+    "url": "https://cdn.segment.com/v1/projects/pZBaZ2QfuFOh7fkyT6Pb0K92LsRIqGgP/settings",
+    "method": "GET",
+    "host": "cdn.segment.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "segment.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Twilio"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "time_utc": "2026-11-26T10:18:32.400790+00:00",
+    "url": "https://accounts.google.com/gsi/style",
+    "method": "GET",
+    "host": "accounts.google.com",
+    "party": "third",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 150,
+    "time_utc": "2026-11-26T10:18:32.401568+00:00",
+    "url": "https://accounts.google.com/gsi/status?client_id=51725810533-m41mtcp9pg3pac6ijemqd64ut7e579ki.apps.googleusercontent.com&cas=P8emqWjBuPQQChkEkmLqTEoiqw8BKhz3E5TrEv9uQU8&bs=YwRqktdQ8oLb1Xfw0uex%2BWHmdxoURGEorCHE8PupFic",
+    "method": "GET",
+    "host": "accounts.google.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 151,
+    "time_utc": "2026-11-26T10:18:32.402064+00:00",
+    "url": "https://tryhackme.com/api/v2/users/anonymous-hash",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 152,
+    "time_utc": "2026-11-26T10:18:32.414640+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/ubuntu-700-latin.1bzfdhm9t_swi.woff2",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 153,
+    "time_utc": "2026-11-26T10:18:32.452230+00:00",
+    "url": "https://cdn.growthbook.io/sub/sdk-v3oBJHwNrlwol8ia",
+    "method": "GET",
+    "host": "cdn.growthbook.io",
+    "party": "third",
+    "resource_type": "eventsource",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 154,
+    "time_utc": "2026-11-26T10:18:32.493630+00:00",
+    "url": "https://tryhackme.com/api/v2/hacktivities/learn",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 155,
+    "time_utc": "2026-11-26T10:18:32.537929+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 156,
+    "time_utc": "2026-11-26T10:18:32.552694+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/black-friday-banner-wordmark.35u6h7saa45li.png",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 157,
+    "time_utc": "2026-11-26T10:18:32.553597+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/black-friday-banner-close.00zf1wfho6093.svg",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 158,
+    "time_utc": "2026-11-26T10:18:32.554507+00:00",
+    "url": "https://tryhackme.com/api/v2/analytics/anonymous-page-view",
+    "method": "POST",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 159,
+    "time_utc": "2026-11-26T10:18:32.576702+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/black-friday-banner-glow-left.35if8e8hd5_m8.svg",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 160,
+    "time_utc": "2026-11-26T10:18:32.577696+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/black-friday-banner-glow-right.0h88mbyrdd0qd.svg",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 161,
+    "time_utc": "2026-11-26T10:18:32.578722+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/source-sans-pro-900-latin.0rpzw7wr-jyrf.woff2",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 162,
+    "time_utc": "2026-11-26T10:18:32.639009+00:00",
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-Z8D4WL3D4P&cx=c&gtm=4e6bh1",
+    "method": "GET",
+    "host": "www.googletagmanager.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 163,
+    "time_utc": "2026-11-26T10:18:32.640004+00:00",
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-17522159332&cx=c&gtm=4e6bh1",
+    "method": "GET",
+    "host": "www.googletagmanager.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 164,
+    "time_utc": "2026-11-26T10:18:32.640905+00:00",
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "method": "GET",
+    "host": "connect.facebook.net",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "facebook.net",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Meta"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Meta"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "time_utc": "2026-11-26T10:18:32.642349+00:00",
+    "url": "https://www.redditstatic.com/ads/pixel.js",
+    "method": "GET",
+    "host": "www.redditstatic.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "redditstatic.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "reddit"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "time_utc": "2026-11-26T10:18:32.643167+00:00",
+    "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "method": "GET",
+    "host": "snap.licdn.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "licdn.com",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Microsoft"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "time_utc": "2026-11-26T10:18:32.644060+00:00",
+    "url": "https://js.hs-scripts.com/7168674.js",
+    "method": "GET",
+    "host": "js.hs-scripts.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "hs-scripts.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "HubSpot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "time_utc": "2026-11-26T10:18:32.689703+00:00",
+    "url": "https://tryhackme.com/_vercel/speed-insights/script.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 169,
+    "time_utc": "2026-11-26T10:18:32.690730+00:00",
+    "url": "https://tryhackme.com/api/v2/users/missions/weekly",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 401,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 170,
+    "time_utc": "2026-11-26T10:18:32.691628+00:00",
+    "url": "https://tryhackme.com/api/v2/site-stats",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 171,
+    "time_utc": "2026-11-26T10:18:32.704516+00:00",
+    "url": "https://assets.tryhackme.com/img/paths/defendingaws-new.svg",
+    "method": "GET",
+    "host": "assets.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 172,
+    "time_utc": "2026-11-26T10:18:32.705932+00:00",
+    "url": "https://cdn-images.tryhackme.com/path-icons/1786377053766-SOCL2-square.svg",
+    "method": "GET",
+    "host": "cdn-images.tryhackme.com",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 173,
+    "time_utc": "2026-11-26T10:18:32.716519+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/27yyk-re1oq0f.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 174,
+    "time_utc": "2026-11-26T10:18:32.769274+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/chunks/2ahrcyce74zu0.js",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 175,
+    "time_utc": "2026-11-26T10:18:32.824166+00:00",
+    "url": "https://pixel-config.reddit.com/pixels/a2_hido76mgqlqt/config",
+    "method": "GET",
+    "host": "pixel-config.reddit.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "pixel-config.reddit.com",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "reddit"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "time_utc": "2026-11-26T10:18:32.825608+00:00",
+    "url": "https://alb.reddit.com/rp?id=a2_hido76mgqlqt&event=PageVisit",
+    "method": "POST",
+    "host": "alb.reddit.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "alb.reddit.com",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "reddit"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "time_utc": "2026-11-26T10:18:32.827834+00:00",
+    "url": "https://cdn.segment.com/next-integrations/actions/amplitude-plugins/0d6911983fe714721984.js",
+    "method": "GET",
+    "host": "cdn.segment.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "segment.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Twilio"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "time_utc": "2026-11-26T10:18:32.828339+00:00",
+    "url": "https://cdn.segment.com/next-integrations/actions/reddit-plugins/038ca1803037e82db89f.js",
+    "method": "GET",
+    "host": "cdn.segment.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "segment.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Twilio"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "time_utc": "2026-11-26T10:18:32.863265+00:00",
+    "url": "https://connect.facebook.net/signals/config/557409617065584?v=2.9.441&r=stable&domain=tryhackme.com&hme=abf59d235177e3601acac6035d7c2a28fadbda4b0c64009bc203ceed9fa8bb90&ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C284%2C283%2C282%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C335%2C336%2C337%2C334%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C351%2C353%2C374%2C257%2C239%2C70%2C240%2C238%2C377%2C368%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190",
+    "method": "GET",
+    "host": "connect.facebook.net",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "facebook.net",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Meta"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Meta"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "time_utc": "2026-11-26T10:18:32.866489+00:00",
+    "url": "https://js.hs-banner.com/v2/7168674/banner.js",
+    "method": "GET",
+    "host": "js.hs-banner.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "hs-banner.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "HubSpot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "time_utc": "2026-11-26T10:18:32.867543+00:00",
+    "url": "https://js.hubspot.com/web-interactives-embed.js",
+    "method": "GET",
+    "host": "js.hubspot.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "js.hubspot.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "HubSpot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "time_utc": "2026-11-26T10:18:32.868660+00:00",
+    "url": "https://js.hsadspixel.net/pixels.js",
+    "method": "GET",
+    "host": "js.hsadspixel.net",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "hsadspixel.net",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "HubSpot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "time_utc": "2026-11-26T10:18:32.869726+00:00",
+    "url": "https://js.hs-analytics.net/analytics/1795688100000/7168674.js",
+    "method": "GET",
+    "host": "js.hs-analytics.net",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "hs-analytics.net",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "HubSpot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "time_utc": "2026-11-26T10:18:32.885724+00:00",
+    "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+    "method": "POST",
+    "host": "px.ads.linkedin.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 204,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "linkedin.com",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Microsoft"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "time_utc": "2026-11-26T10:18:32.887178+00:00",
+    "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=7002268&time=1795688312885&li_adsId=371db690-0f1d-42f3-9466-408563578592&pageLoadId=b7315bd8-e1df-491a-9e67-96dcb8b86dfc&url=https%3A%2F%2Ftryhackme.com%2F&tm=gtmv2",
+    "method": "GET",
+    "host": "px.ads.linkedin.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 302,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "linkedin.com",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Microsoft"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "time_utc": "2026-11-26T10:18:32.937357+00:00",
+    "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Le6gAAtAAAAACVXwFBrsKRXaktfimRk35fxpIv4&co=aHR0cHM6Ly90cnloYWNrbWUuY29tOjQ0Mw..&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=hojt4exxvxls",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 187,
+    "time_utc": "2026-11-26T10:18:32.944400+00:00",
+    "url": "https://cdn.segment.com/next-integrations/actions/4596/98c634b6302314f5278d.js",
+    "method": "GET",
+    "host": "cdn.segment.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "segment.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Twilio"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "time_utc": "2026-11-26T10:18:32.991791+00:00",
+    "url": "https://api.segment.io/v1/t",
+    "method": "POST",
+    "host": "api.segment.io",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "segment.io",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "Twilio"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "time_utc": "2026-11-26T10:18:33.048361+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 190,
+    "time_utc": "2026-11-26T10:18:33.049480+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 191,
+    "time_utc": "2026-11-26T10:18:33.203590+00:00",
+    "url": "https://cta-service-cms2.hubspot.com/web-interactives/public/v1/embed/combinedConfigs?portalId=7168674&currentUrl=https%3A%2F%2Ftryhackme.com%2F",
+    "method": "GET",
+    "host": "cta-service-cms2.hubspot.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "cta-service-cms2.hubspot.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "HubSpot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "time_utc": "2026-11-26T10:18:33.212580+00:00",
+    "url": "https://api.hubapi.com/hs-script-loader-public/v2/config/pixels-and-events/json?portalId=7168674",
+    "method": "GET",
+    "host": "api.hubapi.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "hubapi.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "HubSpot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "time_utc": "2026-11-26T10:18:33.323953+00:00",
+    "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=7002268&time=1795688312885&li_adsId=371db690-0f1d-42f3-9466-408563578592&pageLoadId=b7315bd8-e1df-491a-9e67-96dcb8b86dfc&url=https%3A%2F%2Ftryhackme.com%2F&tm=gtmv2&cookiesTest=true",
+    "method": "GET",
+    "host": "px.ads.linkedin.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "not_intercepted",
+    "status": 302,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "linkedin.com",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Microsoft"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "time_utc": "2026-11-26T10:18:33.396001+00:00",
+    "url": "https://tryhackme.com/_next/static/immutable/media/thinks.0yjivi0v64cyr.riv",
+    "method": "GET",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 195,
+    "time_utc": "2026-11-26T10:18:33.406939+00:00",
+    "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 196,
+    "time_utc": "2026-11-26T10:18:33.420271+00:00",
+    "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 197,
+    "time_utc": "2026-11-26T10:18:33.423021+00:00",
+    "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 198,
+    "time_utc": "2026-11-26T10:18:33.469762+00:00",
+    "url": "https://perf-na1.hsforms.com/embed/v3/counters.gif?key=config-loaded-success&value=1",
+    "method": "GET",
+    "host": "perf-na1.hsforms.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 199,
+    "time_utc": "2026-11-26T10:18:33.491410+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "other",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 200,
+    "time_utc": "2026-11-26T10:18:33.522962+00:00",
+    "url": "https://www.linkedin.com/px/li_sync?redirect=https%3A%2F%2Fpx.ads.linkedin.com%2Fcollect%3Fv%3D2%26fmt%3Djs%26pid%3D7002268%26time%3D1795688312885%26li_adsId%3D371db690-0f1d-42f3-9466-408563578592%26pageLoadId%3Db7315bd8-e1df-491a-9e67-96dcb8b86dfc%26url%3Dhttps%253A%252F%252Ftryhackme.com%252F%26tm%3Dgtmv2%26cookiesTest%3Dtrue%26liSync%3Dtrue",
+    "method": "GET",
+    "host": "www.linkedin.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "not_intercepted",
+    "status": 302,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "linkedin.com",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Microsoft"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "time_utc": "2026-11-26T10:18:33.533885+00:00",
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-17522159332",
+    "method": "GET",
+    "host": "www.googletagmanager.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 202,
+    "time_utc": "2026-11-26T10:18:33.710438+00:00",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z8D4WL3D4P&gtm=45je6bh1v890603083za20ozb9138706448zd9138706448xf1&_p=1795688311946&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&gdid=dZTQ1Zm&_eu=AAAAAGAC&cid=489802908.1795688314&frm=0&pscdl=denied&rcb=4&sr=1365x768&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795688313&sct=1&seg=0&dl=https%3A%2F%2Ftryhackme.com%2F&dt=Learn%20Cyber%20Security%20%7C%20TryHackMe%20Cyber%20Training&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2480",
+    "method": "POST",
+    "host": "www.google-analytics.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 204,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "google-analytics.com",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "Google"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Google"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "time_utc": "2026-11-26T10:18:33.711441+00:00",
+    "url": "https://pagead2.googlesyndication.com/pagead/conversion/17522159332/?random=1795688313192&cv=11&fst=1795688313192&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6bh1v9229011578z89138706448za20gzb9138706448zd9138706448xeaxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785233&u_w=1365&u_h=768&url=https%3A%2F%2Ftryhackme.com%2F&rcb=17&label=6xULCJqGip0bEOTdm6NB&frm=0&tiba=Learn%20Cyber%20Security%20%7C%20TryHackMe%20Cyber%20Training&gdid=dZTQ1Zm&bttype=purchase&value=0&hn=www.googleadservices.com&npa=1&pscdl=denied&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=CA&category=acrcp_v1_512&ept=6",
+    "method": "POST",
+    "host": "pagead2.googlesyndication.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 204,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "googlesyndication.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Google"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Google"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "time_utc": "2026-11-26T10:18:33.712434+00:00",
+    "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=2&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Ftryhackme.com%2F&scrsrc=googletagmanager.com&rnd=471753530.1795688314&navt=n&npa=1&ep.ads_data_redaction=0&gdid=dZTQ1Zm&gtm=45He6bh1v9138706448za200zd9138706448xeaxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938468~120385423~120469145~120469153~121246026~121246034~123785234&tft=1795688313706&tfd=2494&fmt=8",
+    "method": "POST",
+    "host": "pagead2.googlesyndication.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "googlesyndication.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Google"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Google"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "time_utc": "2026-11-26T10:18:33.713315+00:00",
+    "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=17&frm=0&apvc=0&tid=AW-17522159332&en=page_view&dl=https%3A%2F%2Ftryhackme.com%2F&scrsrc=www.googletagmanager.com&rnd=471753530.1795688314&navt=n&npa=1&gdid=dZTQ1Zm&_tu=CA&gtm=45be6bh1v9229011578za20ozb9138706448zd9138706448xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785233&tft=1795688313708&tfd=2495&tids=AW-17522159332&fmt=8",
+    "method": "POST",
+    "host": "pagead2.googlesyndication.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "googlesyndication.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Google"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Google"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "time_utc": "2026-11-26T10:18:33.753948+00:00",
+    "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=7002268&time=1795688312885&li_adsId=371db690-0f1d-42f3-9466-408563578592&pageLoadId=b7315bd8-e1df-491a-9e67-96dcb8b86dfc&url=https%3A%2F%2Ftryhackme.com%2F&tm=gtmv2&cookiesTest=true&liSync=true",
+    "method": "GET",
+    "host": "px.ads.linkedin.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "not_intercepted",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "linkedin.com",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Microsoft"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "time_utc": "2026-11-26T10:18:33.946852+00:00",
+    "url": "https://track.hubspot.com/__ptq.gif?k=1&sd=1365x768&cd=24-bit&cs=UTF-8&ln=en-us&bfp=dece98a39cca186148babc34a643112d&v=1.1&a=7168674&rcu=https%3A%2F%2Ftryhackme.com%2F&pu=https%3A%2F%2Ftryhackme.com%2F&t=Learn+Cyber+Security+%7C+TryHackMe+Cyber+Training&cts=1795688313944&vi=ed7b76b6ae65e7936ca7fd5a3a1a4fce&nc=true&u=256179476.ed7b76b6ae65e7936ca7fd5a3a1a4fce.1795688313943.1795688313943.1795688313943.1&b=256179476.1.1795688313943&cc=15",
+    "method": "GET",
+    "host": "track.hubspot.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "track.hubspot.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "HubSpot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "time_utc": "2026-11-26T10:18:33.951790+00:00",
+    "url": "https://kit.fontawesome.com/b1f646e336.js",
+    "method": "GET",
+    "host": "kit.fontawesome.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 209,
+    "time_utc": "2026-11-26T10:18:33.952687+00:00",
+    "url": "https://assets.customer.io/assets/track-eu.js",
+    "method": "GET",
+    "host": "assets.customer.io",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 210,
+    "time_utc": "2026-11-26T10:18:34.084955+00:00",
+    "url": "https://assets.customer.io/assets/in-app-eu.js",
+    "method": "GET",
+    "host": "assets.customer.io",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 211,
+    "time_utc": "2026-11-26T10:18:34.135742+00:00",
+    "url": "https://track-eu.customer.io/events/page.gif?name=https%3A%2F%2Ftryhackme.com%2F&data%5Bwidth%5D=1365&data%5Bheight%5D=768&c=&s=74324cba-014d-4841-a21f-075e3f35f90e&site_id=1fb6cc3507accadb5446&timestamp=1795688314133",
+    "method": "GET",
+    "host": "track-eu.customer.io",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 212,
+    "time_utc": "2026-11-26T10:18:34.147915+00:00",
+    "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro.min.css?token=b1f646e336",
+    "method": "GET",
+    "host": "ka-p.fontawesome.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 213,
+    "time_utc": "2026-11-26T10:18:34.148919+00:00",
+    "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v4-shims.min.css?token=b1f646e336",
+    "method": "GET",
+    "host": "ka-p.fontawesome.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 214,
+    "time_utc": "2026-11-26T10:18:34.149779+00:00",
+    "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v5-font-face.min.css?token=b1f646e336",
+    "method": "GET",
+    "host": "ka-p.fontawesome.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 215,
+    "time_utc": "2026-11-26T10:18:34.150625+00:00",
+    "url": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v4-font-face.min.css?token=b1f646e336",
+    "method": "GET",
+    "host": "ka-p.fontawesome.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 216,
+    "time_utc": "2026-11-26T10:18:34.151364+00:00",
+    "url": "https://kit.fontawesome.com/b1f646e336/20051975/kit-upload.css",
+    "method": "GET",
+    "host": "kit.fontawesome.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 217,
+    "time_utc": "2026-11-26T10:18:34.152907+00:00",
+    "url": "https://code.gist.build/web/latest/gist.min.js",
+    "method": "GET",
+    "host": "code.gist.build",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 302,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 218,
+    "time_utc": "2026-11-26T10:18:34.345566+00:00",
+    "url": "https://code.gist.build/web/3.29.1/gist.min.js",
+    "method": "GET",
+    "host": "code.gist.build",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "not_intercepted",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 219,
+    "time_utc": "2026-11-26T10:18:37.554648+00:00",
+    "url": "https://tryhackme.com/api/v2/client-insights",
+    "method": "POST",
+    "host": "tryhackme.com",
+    "party": "first",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  }
+]

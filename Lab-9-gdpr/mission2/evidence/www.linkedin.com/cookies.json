@@ -1,0 +1,41 @@
+[
+  {
+    "name": "__cf_bm",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "party": "first",
+    "type": "persistent",
+    "expires_utc": "2026-11-26T10:01:58.696885+00:00",
+    "remaining_days": 0.020663766342180746,
+    "value_length": 199,
+    "secure": true,
+    "http_only": true,
+    "same_site": "None"
+  },
+  {
+    "name": "bcookie",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "party": "first",
+    "type": "persistent",
+    "expires_utc": "2027-11-26T09:31:58.735221+00:00",
+    "remaining_days": 364.99983087671023,
+    "value_length": 42,
+    "secure": true,
+    "http_only": false,
+    "same_site": "None"
+  },
+  {
+    "name": "bscookie",
+    "domain": ".www.linkedin.com",
+    "path": "/",
+    "party": "first",
+    "type": "persistent",
+    "expires_utc": "2027-11-26T09:31:58.735302+00:00",
+    "remaining_days": 364.99983087764844,
+    "value_length": 88,
+    "secure": true,
+    "http_only": true,
+    "same_site": "None"
+  }
+]

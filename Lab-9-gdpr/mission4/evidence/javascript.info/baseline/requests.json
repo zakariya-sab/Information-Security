@@ -1,0 +1,1870 @@
+[
+  {
+    "id": 1,
+    "time_utc": "2026-11-26T10:19:35.712343+00:00",
+    "url": "https://javascript.info/",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 2,
+    "time_utc": "2026-11-26T10:19:36.133212+00:00",
+    "url": "https://javascript.info/pack/styles.48f6a3ffa30e6e876c44.css",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 3,
+    "time_utc": "2026-11-26T10:19:36.133814+00:00",
+    "url": "https://fonts.googleapis.com/css?family=Open+Sans:bold,italic,bolditalic",
+    "method": "GET",
+    "host": "fonts.googleapis.com",
+    "party": "third",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 4,
+    "time_utc": "2026-11-26T10:19:36.134227+00:00",
+    "url": "https://javascript.info/pack/init.d7b453b8d96458d1feb5.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 5,
+    "time_utc": "2026-11-26T10:19:36.134614+00:00",
+    "url": "https://javascript.info/pack/frontpage.11cace637038da956f0a.css",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 6,
+    "time_utc": "2026-11-26T10:19:36.135335+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_en.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 7,
+    "time_utc": "2026-11-26T10:19:36.135802+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_en-white.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 8,
+    "time_utc": "2026-11-26T10:19:36.154304+00:00",
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "method": "GET",
+    "host": "static.cloudflareinsights.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "cloudflareinsights.com",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "Cloudflare"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "time_utc": "2026-11-26T10:19:36.198149+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_small_en.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 10,
+    "time_utc": "2026-11-26T10:19:36.199859+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_small_en-white.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 11,
+    "time_utc": "2026-11-26T10:19:36.302743+00:00",
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-2LWB61WGYJ",
+    "method": "GET",
+    "host": "www.googletagmanager.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 12,
+    "time_utc": "2026-11-26T10:19:36.304345+00:00",
+    "url": "https://mc.yandex.ru/metrika/watch.js",
+    "method": "GET",
+    "host": "mc.yandex.ru",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": null,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "mc.yandex.ru",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Yandex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "time_utc": "2026-11-26T10:19:36.305162+00:00",
+    "url": "https://javascript.info/pack/head.7d86a9aecbe0364c12ff.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 14,
+    "time_utc": "2026-11-26T10:19:36.305976+00:00",
+    "url": "https://javascript.info/pack/tutorial.7713ed19b475b96cf81b.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 15,
+    "time_utc": "2026-11-26T10:19:36.306703+00:00",
+    "url": "https://javascript.info/pack/frontpage.e24088ee6d9ec0c07033.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 16,
+    "time_utc": "2026-11-26T10:19:36.307433+00:00",
+    "url": "https://javascript.info/pack/footer.d85b74e999a90f5a009c.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 17,
+    "time_utc": "2026-11-26T10:19:36.313513+00:00",
+    "url": "https://javascript.info/pack/icons.2316dced6b408229c4f8.woff",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 18,
+    "time_utc": "2026-11-26T10:19:36.315334+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_en.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 19,
+    "time_utc": "2026-11-26T10:19:36.361306+00:00",
+    "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4gaVI.woff2",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 20,
+    "time_utc": "2026-11-26T10:19:36.390123+00:00",
+    "url": "https://javascriptinfo.disqus.com/embed.js",
+    "method": "GET",
+    "host": "javascriptinfo.disqus.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "time_utc": "2026-11-26T10:19:36.423011+00:00",
+    "url": "https://www.google.com/recaptcha/api.js?onload=captchaCallback&render=explicit",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 22,
+    "time_utc": "2026-11-26T10:19:36.545241+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 23,
+    "time_utc": "2026-11-26T10:19:36.795915+00:00",
+    "url": "https://analytics.google.com/g/collect?v=2&tid=G-2LWB61WGYJ&gtm=45je6bh1v9135769872za208zd9135769872xf1&_p=1795688376301&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAACAC&cid=1691923869.1795688377&frm=0&ibt=1&ir=1&ngs=1&pscdl=noapi&rcb=9&sr=1365x768&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795688376&sct=1&seg=0&dl=https%3A%2F%2Fjavascript.info%2F&dt=The%20Modern%20JavaScript%20Tutorial&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1082",
+    "method": "POST",
+    "host": "analytics.google.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 204,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "analytics.google.com",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "Google"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "time_utc": "2026-11-26T10:19:36.796929+00:00",
+    "url": "https://stats.g.doubleclick.net/g/collect?v=2&ngs=1&ibt=1&tid=G-2LWB61WGYJ&cid=1691923869.1795688377&gtm=45je6bh1v9135769872za208zd9135769872xf1&rcb=9&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034",
+    "method": "POST",
+    "host": "stats.g.doubleclick.net",
+    "party": "third",
+    "resource_type": "ping",
+    "route_action": "continued",
+    "status": 204,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "doubleclick.net",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Google"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Google"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "time_utc": "2026-11-26T10:19:36.797940+00:00",
+    "url": "https://www.google.co.ma/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&ngs=1&ibt=1&tid=G-2LWB61WGYJ&cid=1691923869.1795688377&gtm=45je6bh1v9135769872za208zd9135769872xf1&rcb=9&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938466~115938468~120213116~120385422~120469145~120469153~121246026~121246034&z=1514635028",
+    "method": "GET",
+    "host": "www.google.co.ma",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 26,
+    "time_utc": "2026-11-26T10:19:36.821336+00:00",
+    "url": "https://disqus.com/embed/comments/?base=default&f=javascriptinfo&t_i=&t_u=https%3A%2F%2Fjavascript.info%2F&t_e=The%20Modern%20JavaScript%20Tutorial&t_d=The%20Modern%20JavaScript%20Tutorial&t_t=The%20Modern%20JavaScript%20Tutorial&s_o=default",
+    "method": "GET",
+    "host": "disqus.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "time_utc": "2026-11-26T10:19:36.822216+00:00",
+    "url": "https://javascriptinfo.disqus.com/polls.js",
+    "method": "GET",
+    "host": "javascriptinfo.disqus.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "time_utc": "2026-11-26T10:19:37.001071+00:00",
+    "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfmLAEVAAAAAJMykMnf7aY8nkyTRmYi2ynx51R1&co=aHR0cHM6Ly9qYXZhc2NyaXB0LmluZm86NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=2scz0r955yea",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 29,
+    "time_utc": "2026-11-26T10:19:37.068798+00:00",
+    "url": "https://c.disquscdn.com/next/embed/lounge.load.19f96c3d24ff223ec27a89618c5531af.js",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "time_utc": "2026-11-26T10:19:37.069688+00:00",
+    "url": "https://c.disquscdn.com/embedv2/latest/embedv2.js",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "time_utc": "2026-11-26T10:19:37.085447+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 32,
+    "time_utc": "2026-11-26T10:19:37.086256+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 33,
+    "time_utc": "2026-11-26T10:19:37.123049+00:00",
+    "url": "https://polls.services.disqus.com/poll?base=default&f=javascriptinfo&p=smart&r=https%3A%2F%2Fjavascript.info%2F&p_u=https%3A%2F%2Fjavascript.info%2F&p_i=&p_ia&p_c=Tech",
+    "method": "GET",
+    "host": "polls.services.disqus.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "time_utc": "2026-11-26T10:19:37.220908+00:00",
+    "url": "https://c.disquscdn.com/next/embed/common.bundle.6d44a10ef7a5b4dbda406b420b93b210.js",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "time_utc": "2026-11-26T10:19:37.285502+00:00",
+    "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 36,
+    "time_utc": "2026-11-26T10:19:37.294224+00:00",
+    "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 37,
+    "time_utc": "2026-11-26T10:19:37.295048+00:00",
+    "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 38,
+    "time_utc": "2026-11-26T10:19:37.352704+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "other",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 39,
+    "time_utc": "2026-11-26T10:19:37.353893+00:00",
+    "url": "https://c.disquscdn.com/next/embed/styles/lounge.0cac168e69be819cc3e3a9bc73b7d30a.css",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "time_utc": "2026-11-26T10:19:37.359809+00:00",
+    "url": "https://c.disquscdn.com/next/embed/lounge.bundle.6ef281c28388501791d06d7bf7bea025.js",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "time_utc": "2026-11-26T10:19:37.360679+00:00",
+    "url": "https://disqus.com/next/config.js",
+    "method": "GET",
+    "host": "disqus.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "time_utc": "2026-11-26T10:19:37.432062+00:00",
+    "url": "https://disqus.com/api/3.0/forums/details?forum=javascriptinfo&attach=forumFeatures&api_key=E8Uh5l5fHZ6gD8U3KycjAIAk46f68Zw7C6eW8WSjZvCLXebZ7p0r1yrYDrLilk2F",
+    "method": "GET",
+    "host": "disqus.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "time_utc": "2026-11-26T10:19:37.453411+00:00",
+    "url": "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap",
+    "method": "GET",
+    "host": "fonts.googleapis.com",
+    "party": "third",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 44,
+    "time_utc": "2026-11-26T10:19:37.477374+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/svg-sprite.8a349b6cc747ae8b8f6c908c872f58e2.svg",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "time_utc": "2026-11-26T10:19:37.478281+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/loader.ba7c86e8b4b6135bb668d05223f8f127.gif",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "time_utc": "2026-11-26T10:19:37.479072+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/email.727e30eb9b6c1e85cb010b9c8eb04c7e.svg",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "time_utc": "2026-11-26T10:19:37.479945+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/privacy.8c96be6b50de1c3fab838c5f050e0be5.svg",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "time_utc": "2026-11-26T10:19:37.480782+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/warning.3bc0b4bff6c268a4ceaf404014b9be42.svg",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "time_utc": "2026-11-26T10:19:37.481833+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/sprite.ad630a07080a45451f139a7487853ff8.png",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "time_utc": "2026-11-26T10:19:37.482902+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/font/icons.8f846ddd044d44ab194f9e7a6216eed1.woff2",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "time_utc": "2026-11-26T10:19:37.500805+00:00",
+    "url": "https://a.disquscdn.com/1793094956/images/noavatar92.png",
+    "method": "GET",
+    "host": "a.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "time_utc": "2026-11-26T10:19:37.524761+00:00",
+    "url": "https://c.disquscdn.com/polls/latest/assets/polls.css",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "time_utc": "2026-11-26T10:19:37.573834+00:00",
+    "url": "https://connect.facebook.net/en_US/sdk.js",
+    "method": "GET",
+    "host": "connect.facebook.net",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "facebook.net",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Meta"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Meta"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "time_utc": "2026-11-26T10:19:37.574724+00:00",
+    "url": "https://apis.google.com/js/api.js",
+    "method": "GET",
+    "host": "apis.google.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 55,
+    "time_utc": "2026-11-26T10:19:37.590476+00:00",
+    "url": "https://fonts.gstatic.com/l/font?kit=KFOBCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbQuYoPsOC-chym82_D9n6ufF&skey=a0a0114a1dcab3ac&v=v51",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 56,
+    "time_utc": "2026-11-26T10:19:37.592026+00:00",
+    "url": "https://fonts.gstatic.com/l/font?kit=KFOBCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbQuYoPsOC-chym82_D9n6ufF&skey=a0a0114a1dcab3ac&v=v51",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 57,
+    "time_utc": "2026-11-26T10:19:37.592990+00:00",
+    "url": "https://fonts.gstatic.com/l/font?kit=KFOBCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbQuYoPsOC-chym82_D9n6ufF&skey=a0a0114a1dcab3ac&v=v51",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 58,
+    "time_utc": "2026-11-26T10:19:37.593863+00:00",
+    "url": "https://fonts.gstatic.com/l/font?kit=KFOfCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQ6gTWYoy7ZGgj03tYqdfHZfU&skey=c608c610063635f9&v=v51",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 59,
+    "time_utc": "2026-11-26T10:19:37.595400+00:00",
+    "url": "https://fonts.gstatic.com/l/font?kit=KFOBCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbQuYoPsOC-chym82_D9n6ufF&skey=a0a0114a1dcab3ac&v=v51",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 60,
+    "time_utc": "2026-11-26T10:19:37.596308+00:00",
+    "url": "https://fonts.gstatic.com/l/font?kit=KFOfCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQ6gTWYoy7ZGgj03tYqdfHZfU&skey=c608c610063635f9&v=v51",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 61,
+    "time_utc": "2026-11-26T10:19:37.597489+00:00",
+    "url": "https://c.disquscdn.com/polls/latest/assets/polls.bundle.js",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "time_utc": "2026-11-26T10:19:37.847529+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/ellipsis.94b0cd31829c4ae3174ca1dff048e390.svg",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "time_utc": "2026-11-26T10:19:37.848414+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/follow-v2.411b1215980cdde315e43cc006cfbea6.svg",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "time_utc": "2026-11-26T10:19:37.849241+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/like.855606fb4e3a7a6448e6c782f3f54e5a.svg",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "time_utc": "2026-11-26T10:19:37.850183+00:00",
+    "url": "https://c.disquscdn.com/next/embed/assets/img/dislike.612d8ba98928c381e4c789c1b309cda1.svg",
+    "method": "GET",
+    "host": "c.disquscdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disquscdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "time_utc": "2026-11-26T10:19:37.891750+00:00",
+    "url": "https://connect.facebook.net/en_US/bundle/sdk.js/",
+    "method": "GET",
+    "host": "connect.facebook.net",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "facebook.net",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Meta"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Meta"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "time_utc": "2026-11-26T10:19:37.896626+00:00",
+    "url": "https://apis.google.com/_/scs/abc-static/_/js/k=gapi.lb.en.smUXTMp7CeY.O/m=auth2/rt=j/sv=1/d=1/ed=1/rs=AHpOoo_-UMASGI-dbLvJPxfO6N46l3l46A/cb=gapi.loaded_0?le=scs,fedcm_migration_mod",
+    "method": "GET",
+    "host": "apis.google.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 68,
+    "time_utc": "2026-11-26T10:19:37.902582+00:00",
+    "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&k=6LfmLAEVAAAAAJMykMnf7aY8nkyTRmYi2ynx51R1&bft=0dAFcWeA5aU0NI1bPIDzfZ7vPXMCXumGzx8RLqgREFKYpQ4hPxbyb7CGtPPn8RBUFB0rnt8UPOQjrsTChOVv8bsH8kVuQH4S4NKA",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 69,
+    "time_utc": "2026-11-26T10:19:37.906313+00:00",
+    "url": "https://disqus.com/api/3.0/forums/details?forum=javascriptinfo&api_key=E8Uh5l5fHZ6gD8U3KycjAIAk46f68Zw7C6eW8WSjZvCLXebZ7p0r1yrYDrLilk2F",
+    "method": "GET",
+    "host": "disqus.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "time_utc": "2026-11-26T10:19:38.063302+00:00",
+    "url": "https://accounts.google.com/o/oauth2/iframe",
+    "method": "GET",
+    "host": "accounts.google.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 71,
+    "time_utc": "2026-11-26T10:19:38.079637+00:00",
+    "url": "https://polls.services.disqus.com/event.js?event=activity&section=default&area=n%2Fa&product=poll&poll=447720399032104&poll_id=447720399032104&forum=javascriptinfo&zone=poll&imp=58nrtjt3l4mnga&prev_imp=&user_id=&page_referrer=direct&page_url=https%3A%2F%2Fjavascript.info%2F&verb=load&object_type=product&object_id=poll&extra_data=%7B%22color_scheme%22%3A%22light%22%2C%22anchor_color%22%3A%22rgb(67%2C110%2C189)%22%2C%22typeface%22%3A%22sans-serif%22%2C%22width%22%3A620%2C%22gpc%22%3A0%2C%22abe%22%3A%220%22%7D&type=vertical",
+    "method": "GET",
+    "host": "polls.services.disqus.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "time_utc": "2026-11-26T10:19:38.124305+00:00",
+    "url": "https://connect.facebook.net/app_config/json/52254943976/",
+    "method": "GET",
+    "host": "connect.facebook.net",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "facebook.net",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Meta"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Meta"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "time_utc": "2026-11-26T10:19:38.125217+00:00",
+    "url": "https://www.facebook.com/x/oauth/status?ancestor_origins=https%3A%2F%2Fjavascript.info&client_id=52254943976&input_token&origin=1&page_load=true&redirect_uri=https%3A%2F%2Fdisqus.com%2Fembed%2Fcomments%2F%3Fbase%3Ddefault%26f%3Djavascriptinfo%26t_i%3D%26t_u%3Dhttps%253A%252F%252Fjavascript.info%252F%26t_e%3DThe%2520Modern%2520JavaScript%2520Tutorial%26t_d%3DThe%2520Modern%2520JavaScript%2520Tutorial%26t_t%3DThe%2520Modern%2520JavaScript%2520Tutorial%26s_o%3Ddefault%23version%3D19f96c3d24ff223ec27a89618c5531af&sdk=joey&wants_cookie_data=false",
+    "method": "GET",
+    "host": "www.facebook.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "facebook.com",
+        "classifications": [
+          {
+            "category": "Social",
+            "owner": "Meta"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Meta"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "time_utc": "2026-11-26T10:19:38.165357+00:00",
+    "url": "https://www.google.com/recaptcha/api2/reload?k=6LfmLAEVAAAAAJMykMnf7aY8nkyTRmYi2ynx51R1",
+    "method": "POST",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 75,
+    "time_utc": "2026-11-26T10:19:38.248770+00:00",
+    "url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.IdpIFrameHttp.en_US.B5YSqZlrO64.2018.O/am=AiAAMA/d=1/rs=AOaEmlFiu-po2JN5w7N4_E9T4wTe1fydjg/m=base",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 76,
+    "time_utc": "2026-11-26T10:19:38.250946+00:00",
+    "url": "https://csp.withgoogle.com/csp/IdpIFrameHttp/fine-allowlist",
+    "method": "POST",
+    "host": "csp.withgoogle.com",
+    "party": "third",
+    "resource_type": "other",
+    "route_action": "continued",
+    "status": null,
+    "failure": "net::ERR_BLOCKED_BY_ORB",
+    "tracker_matches": []
+  },
+  {
+    "id": 77,
+    "time_utc": "2026-11-26T10:19:38.294187+00:00",
+    "url": "https://www.gstatic.com/recaptcha/api2/refresh_2x.png",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 78,
+    "time_utc": "2026-11-26T10:19:38.295212+00:00",
+    "url": "https://www.gstatic.com/recaptcha/api2/audio_2x.png",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 79,
+    "time_utc": "2026-11-26T10:19:38.296191+00:00",
+    "url": "https://www.gstatic.com/recaptcha/api2/info_2x.png",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 80,
+    "time_utc": "2026-11-26T10:19:38.297819+00:00",
+    "url": "https://www.google.com/recaptcha/api2/payload?p=06AFcWeA6vbKHGBbZ9BYfQ3YHXzyCkiF6gNl-jPY-nQcMuPQZ5TjkAcAKS0bLdbGKTdA9yHNtcfxQPSJT1a5lVr3iq0o7P5cctVvJDdoiZBo3kqbaV1lsUT9cWmG0ecPjwBRfVKkjRnNUt99VesQJzEO4-yteENoWDjodYBo6y6QZ4Q9Qg0uAyQoVxD28sEhJjbSYGZbZ2sM84ujf24AXHCzHvrUPvw57f_Q&k=6LfmLAEVAAAAAJMykMnf7aY8nkyTRmYi2ynx51R1",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 81,
+    "time_utc": "2026-11-26T10:19:38.305320+00:00",
+    "url": "https://accounts.google.com/o/oauth2/iframerpc?action=checkOrigin&origin=https%3A%2F%2Fdisqus.com&client_id=508198334196-bgmagrg0a2rub674g0shidj8fnd50dji.apps.googleusercontent.com&fedcm_enabled=true",
+    "method": "GET",
+    "host": "accounts.google.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 82,
+    "time_utc": "2026-11-26T10:19:38.448863+00:00",
+    "url": "https://referrer.disqus.com/juggler/stat.gif?event=cmp.gpp.absent",
+    "method": "GET",
+    "host": "referrer.disqus.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "time_utc": "2026-11-26T10:19:38.470260+00:00",
+    "url": "https://glitter.services.disqus.com/urls/?callback=dsqGlitterResponseHandler&forum_shortname=javascriptinfo&thread_id=6975514406&referer=&tc=&gpp=&gpp_sid=&gdpr=0",
+    "method": "GET",
+    "host": "glitter.services.disqus.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "time_utc": "2026-11-26T10:19:38.471583+00:00",
+    "url": "https://d-code.liadm.com/did-0049.min.js",
+    "method": "GET",
+    "host": "d-code.liadm.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "liadm.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "ZetaGlobal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "time_utc": "2026-11-26T10:19:38.493001+00:00",
+    "url": "https://referrer.disqus.com/juggler/event.gif?abe=0&embed_hidden=0&load_time=1100&event=init_embed&thread=6975514406&forum=javascriptinfo&forum_id=586323&imp=58nrr7p3gnpvpi&prev_imp&thread_slug=the_modern_javascript_tutorial_682&user_type=anon&theme=next&dnt=0&tracking_enabled=1&experiment=network_default&variant=fallthrough&service=dynamic&promoted_enabled=false&max_enabled=true&referrer=https%3A%2F%2Fjavascript.info%2F",
+    "method": "GET",
+    "host": "referrer.disqus.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "time_utc": "2026-11-26T10:19:38.696595+00:00",
+    "url": "https://rp.liadm.com/j?dtstmp=1795688378694&did=did-0049&se=eyJzZW5kZXIiOiJkaXNxdXMifQ&duid=0448f4538813--01m8bnwca4watxycjtz91n9xcm&tv=v3.20.0&pu=https%3A%2F%2Fjavascript.info%2F&ext_dsq__s=58nrr91f64qe8&ext_dsq__u=58nrr91f64qe8&wpn=lc-bundle&wpv=v3.20.0&cd=.javascript.info&cl=aHR0cHM6Ly9qYXZhc2NyaXB0LmluZm8v&pv=6fa45513-cd99-44ec-8878-9e56ceaa4821",
+    "method": "GET",
+    "host": "rp.liadm.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "continued",
+    "status": 302,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "liadm.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "ZetaGlobal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "time_utc": "2026-11-26T10:19:38.814351+00:00",
+    "url": "https://live.rezync.com/pixel.html?c=4656c20ee35215f78e9273796625d90b&cid=c58nrr91f64qe8&pctry=MA&referrer=https%3A%2F%2Fjavascript.info%2F&cache_buster=0.918264336946&gpp=&gpp_sid=&gdpr=0&gdpr_consent=",
+    "method": "GET",
+    "host": "live.rezync.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "rezync.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "ZetaGlobal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "time_utc": "2026-11-26T10:19:38.815209+00:00",
+    "url": "https://io.narrative.io/?companyId=19&id=disqus_id%3Ac58nrr91f64qe8&ret=img&ref=https%3A%2F%2Fjavascript.info%2F",
+    "method": "GET",
+    "host": "io.narrative.io",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 302,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "narrative.io",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "Narrative"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "time_utc": "2026-11-26T10:19:38.815989+00:00",
+    "url": "https://pippio.com/api/sync?pid=1391&ref=https%3A%2F%2Fjavascript.info%2F&it=1&iv=c58nrr91f64qe8",
+    "method": "GET",
+    "host": "pippio.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "pippio.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "LiveRamp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "time_utc": "2026-11-26T10:19:39.027607+00:00",
+    "url": "https://io.narrative.io/?companyId=19&id=disqus_id%3Ac58nrr91f64qe8&ret=img&ref=https%3A%2F%2Fjavascript.info%2F&io.narrative.guid.v2=cdf65aaf-8127-46b9-8df2-07bfa076e684",
+    "method": "GET",
+    "host": "io.narrative.io",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "not_intercepted",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "narrative.io",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "Narrative"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "time_utc": "2026-11-26T10:19:39.054240+00:00",
+    "url": "https://idsync.rlcdn.com/462246.gif?partner_uid=c58nrr91f64qe8",
+    "method": "GET",
+    "host": "idsync.rlcdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 307,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "rlcdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "LiveRamp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "time_utc": "2026-11-26T10:19:39.055061+00:00",
+    "url": "https://ei.rlcdn.com/448046.gif?n=1&partner_site_id=1017&cparams=placement%3D1391",
+    "method": "GET",
+    "host": "ei.rlcdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 307,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "rlcdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "LiveRamp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "time_utc": "2026-11-26T10:19:39.106568+00:00",
+    "url": "https://ib.adnxs.com/getuid?https%3A//live.rezync.com/sync%3Fc%3D4656c20ee35215f78e9273796625d90b%26p%3D093016b0419d19c905c78c859b815219%26pid%3D%24UID%26cache_buster%3D1795688379.0126832",
+    "method": "GET",
+    "host": "ib.adnxs.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "adnxs.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Microsoft"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "time_utc": "2026-11-26T10:19:39.107068+00:00",
+    "url": "https://pixel.tapad.com/idsync/ex/receive?partner_id=3181&partner_device_id=5fc24cac-9227-4bf0-85f5-aee73071977c%3A1795688379.012641",
+    "method": "GET",
+    "host": "pixel.tapad.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 302,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "tapad.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Tapad"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Tapad"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "time_utc": "2026-11-26T10:19:39.155876+00:00",
+    "url": "https://rp.liadm.com/j?dtstmp=1795688378694&did=did-0049&se=eyJzZW5kZXIiOiJkaXNxdXMifQ&duid=0448f4538813--01m8bnwca4watxycjtz91n9xcm&tv=v3.20.0&pu=https%3A%2F%2Fjavascript.info%2F&ext_dsq__s=58nrr91f64qe8&ext_dsq__u=58nrr91f64qe8&wpn=lc-bundle&wpv=v3.20.0&cd=.javascript.info&cl=aHR0cHM6Ly9qYXZhc2NyaXB0LmluZm8v&pv=6fa45513-cd99-44ec-8878-9e56ceaa4821&n3pc=true",
+    "method": "GET",
+    "host": "rp.liadm.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "not_intercepted",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "liadm.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "ZetaGlobal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "time_utc": "2026-11-26T10:19:39.264342+00:00",
+    "url": "https://pixel.tapad.com/idsync/ex/receive/check?partner_id=3181&partner_device_id=5fc24cac-9227-4bf0-85f5-aee73071977c%3A1795688379.012641",
+    "method": "GET",
+    "host": "pixel.tapad.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "not_intercepted",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "tapad.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Tapad"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Tapad"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "time_utc": "2026-11-26T10:19:39.279580+00:00",
+    "url": "https://pippio.com/api/sync?pid=5324&_=2",
+    "method": "GET",
+    "host": "pippio.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "not_intercepted",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "pippio.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "LiveRamp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "time_utc": "2026-11-26T10:19:39.287449+00:00",
+    "url": "https://i.liadm.com/sync-container?duid=0448f4538813--01m8bnwca4watxycjtz91n9xcm&ds=did-0049&euns=1&s=&version=v3.20.0&cd=.javascript.info&pv=6fa45513-cd99-44ec-8878-9e56ceaa4821",
+    "method": "GET",
+    "host": "i.liadm.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "liadm.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "ZetaGlobal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "time_utc": "2026-11-26T10:19:39.294802+00:00",
+    "url": "https://idsync.rlcdn.com/1000.gif?memo=CKabHBIaChYIARDI-AEaDmM1OG5ycjkxZjY0cWU4EAAaDQi7j6DYBhIFCOgHEABCAEoA",
+    "method": "GET",
+    "host": "idsync.rlcdn.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "not_intercepted",
+    "status": 307,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "rlcdn.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "LiveRamp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "time_utc": "2026-11-26T10:19:39.422104+00:00",
+    "url": "https://pippio.com/api/sync?pid=5324&it=1&iv=7999372af81ffd907d8a38cdb43ef2318f7120af175c0fdc2e27b47ba4eb760f791426b5417dce21&_=2",
+    "method": "GET",
+    "host": "pippio.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "not_intercepted",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": [
+      {
+        "listed_domain": "pippio.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "LiveRamp"
+          }
+        ]
+      }
+    ]
+  }
+]

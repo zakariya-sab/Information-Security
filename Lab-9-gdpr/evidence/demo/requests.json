@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "time_utc": "2026-11-26T09:08:46.266083+00:00",
+    "url": "https://example.com/",
+    "method": "GET",
+    "host": "example.com",
+    "resource_type": "document",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 200,
+    "failure": null,
+    "party": "first"
+  },
+  {
+    "id": 2,
+    "time_utc": "2026-11-26T09:08:46.508235+00:00",
+    "url": "https://example.com/s.js",
+    "method": "GET",
+    "host": "example.com",
+    "resource_type": "script",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 200,
+    "failure": null,
+    "party": "first"
+  }
+]

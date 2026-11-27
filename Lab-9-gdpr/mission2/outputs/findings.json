@@ -1,0 +1,5 @@
+[
+  "Median distinct third-party domains attempted: daily-use 6, comparison 8. Response-confirmed medians are 6 and 8, respectively.",
+  "Median stored cookies: daily-use 14, comparison 11. Across ten visits, the descriptive Spearman correlation between numeric Tranco rank and cookie count is -0.097. Higher numeric rank means lower popularity. This small convenience sample cannot establish a general relationship.",
+  "TryHackMe had the largest observed request count (222), including 67 third-party requests and 30 tracker-list matches. Group median tracker-list matches were 3 and 2."
+]

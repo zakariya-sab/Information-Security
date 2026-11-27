@@ -1,0 +1,242 @@
+We value your privacy
+
+We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies.
+
+Customise
+Reject All
+Accept All
+Roadmaps
+AI Tutor
+Packs
+Videos
+Newsletters
+Upgrade
+Login
+Sign Up
+Developer Roadmaps
+
+Skill up with community created roadmaps, guides, and courses.
+
+Roadmaps
+Lesson Packs
+NEW
+Project Ideas
+Go Pro
+Role-based
+31
+Learn with AI
+Backend
+AI Engineer
+Frontend
+Cyber Security
+Full Stack
+DevOps
+Data Analyst
+AI and Data Scientist
+Machine Learning
+Data Engineer
+Network Engineer
+QA
+Software Architect
+Forward Deployed Engineer
+Game Developer
+Android
+UX Design
+Product Manager
+Product Design
+DevSecOps
+BI Analyst
+PostgreSQL
+MLOps
+SEO
+Blockchain
+iOS
+Engineering Manager
+Inference Engineering
+Technical Writer
+Server Side Game Developer
+Developer Relations
+Skill-based
+62
+Python
+System Design
+Java
+Data Structures & Algorithms
+Claude Code
+SQL
+JavaScript
+AI Agents
+Linux
+Vibe Coding
+C++
+Python for Data Analysis
+Computer Science
+HTML
+LeetCode
+Prompt & Context Engineering
+React
+C Programming
+AWS
+Git and GitHub
+Power BI
+Go Roadmap
+ASP.NET Core
+Design and Architecture
+Docker
+API Design
+Kubernetes
+Node.js
+Spring Boot
+Flutter
+Design System
+TypeScript
+CSS
+AI Product Builders
+Shell / Bash
+Rust
+PHP
+R Programming
+AI Red Teaming
+Django
+Angular
+React Native
+OpenClaw
+Next.js
+Terraform
+WordPress
+Laravel
+Kotlin
+MongoDB
+Redis
+Cloudflare
+Vue
+Swift & Swift UI
+GraphQL
+Elasticsearch
+Code Review
+Ruby
+Ruby on Rails
+Scala
+Cloud Computing
+New
+Codex
+New
+Cursor
+New
+Best Practices
+5
+AWS
+API Security
+Backend Performance
+Code Review
+Frontend Performance
+Guides
+LLM as a Judge: What It Is, How It Works, and Best Practices
+Textual
+What Is AI Observability? A Guide for Developers
+Textual
+12 Best Data Observability Tools: Pros, Cons and Pricing
+Textual
+WebSocket vs SSE: Differences, Use Cases & When to Pick
+Textual
+Claude Code or Codex? How to Pick the Right AI Agent
+Textual
+Claude Code vs OpenCode: Which Coding Agent Fits You?
+Textual
+Python super() and init: Multiple Inheritance Guide
+Textual
+Top 60+ Angular Interview Questions (and answers)
+Question
+Top 60+ Spring Boot Interview Questions and Answers
+Question
+Top 50 Kubernetes Interview Questions and Answers
+Question
+30 C++ Interview Questions and Answers (+Quiz!)
+Question
+Top 30 System Design Interview Questions (+ Quiz!)
+Question
+Top 37 REST API Interview Questions (and Answers)
+Question
+Top 20 Python Interview Questions and Answers
+Question
+View All Guides →
+
+Actively Maintained
+
+We are always improving our content, adding new resources and adding features to enhance your learning experience.
+
+26 Oct, 2026
+3 New Roadmaps, 2 Revamped Ones, Videos and Game
+17 Sep, 2026
+New Roadmaps, Lesson Packs and UX/UI updates
+17 Aug, 2026
+2 Roadmaps, Newsletter Page
+13 Jul, 2026
+Lesson Packs, 4 new Roadmaps, Cyber Newsletter
+25 May, 2026
+Network Engineer, Python Guides, Newsletters
+28 Apr, 2026
+OpenClaw, LeetCode and Newsletters
+26 Mar, 2026
+Scala Roadmap, AI Engineer Review
+27 Feb, 2026
+Claude Code, Vibe Coding and AI in Guides
+31 Jan, 2026
+Ruby, Rails, Django and Reviews
+31 Dec, 2025
+Elasticsearch, WordPress, DevsecOps and AI in Guides
+View Full Changelog
+Subscribe for Notifications
+
+Join the Community
+
+roadmap.sh is among the top 10 most starred projects on GitHub and is visited by hundreds of thousands of developers every month.
+
+Top 10
+ out of 28M!
+
+373K
+
+GitHub Stars
+
+Star us on GitHub
+Help us reach #1
+
++90k
+every month
+
++3.2M
+
+Registered Users
+
+Register yourself
+Commit to your growth
+
++2k
+every month
+
+52K
+
+Discord Members
+
+Join on Discord
+Join the community
+
+Roadmaps
+Guides
+FAQs
+YouTube
+
+roadmap.sh
+by
+@nilbuild
+
+Community created roadmaps, best practices, projects, articles, resources and journeys to help you choose your path and grow in your career.
+
+© roadmap.sh·Terms·Privacy·
+
+The top DevOps resource for Kubernetes, cloud-native computing, and large-scale development and deployment.
+
+DevOps·Kubernetes·Cloud-Native
+
+Cookie Settings

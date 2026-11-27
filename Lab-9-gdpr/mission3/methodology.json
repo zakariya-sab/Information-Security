@@ -1,0 +1,111 @@
+{
+  "measurement_date": "2026-11-26",
+  "research_date": "2026-11-26",
+  "sites": [
+    "LinkedIn",
+    "YouTube",
+    "Canvas UM6P",
+    "TryHackMe",
+    "Outlook School",
+    "CSS-Tricks",
+    "roadmap.sh",
+    "Exercism",
+    "JavaScript.info",
+    "Standard Ebooks"
+  ],
+  "requests_examined": 967,
+  "parameter_occurrences": 946,
+  "distinct_parameter_names": 379,
+  "query_occurrences": 832,
+  "post_body_occurrences": 114,
+  "excluded_occurrences": 1,
+  "cloud_max_words": 80,
+  "sources": {
+    "S1": {
+      "title": "Meta: fbp and fbc parameters",
+      "url": "https://developers.facebook.com/documentation/ads-commerce/conversions-api/parameters/fbp-and-fbc"
+    },
+    "S2": {
+      "title": "Twilio: client-side persistence in Analytics.js",
+      "url": "https://www.twilio.com/docs/segment/connections/sources/catalog/libraries/website/javascript/cookie-validity-update"
+    },
+    "S3": {
+      "title": "Cloudflare: cookies",
+      "url": "https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/"
+    },
+    "S4": {
+      "title": "Google: how cookies are used",
+      "url": "https://policies.google.com/technologies/cookies?hl=en"
+    },
+    "S5": {
+      "title": "Google Analytics: GA4 cookie usage",
+      "url": "https://support.google.com/analytics/answer/11397207?hl=en"
+    },
+    "S6": {
+      "title": "Google: reCAPTCHA FAQ",
+      "url": "https://developers.google.com/recaptcha/docs/faq"
+    },
+    "S7": {
+      "title": "Google Analytics: data collection",
+      "url": "https://support.google.com/analytics/answer/11593727?hl=en"
+    },
+    "S8": {
+      "title": "Twilio: managing identity in Analytics.js",
+      "url": "https://www.twilio.com/docs/segment/connections/sources/catalog/libraries/website/javascript/identity"
+    },
+    "S9": {
+      "title": "Microsoft: OAuth authorization code flow",
+      "url": "https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow"
+    },
+    "S10": {
+      "title": "GDPR, Regulation (EU) 2016/679",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/"
+    },
+    "S11": {
+      "title": "European Data Protection Board: FAQ",
+      "url": "https://www.edpb.europa.eu/contact/frequently-asked-questions_en"
+    }
+  },
+  "evidence_sha256": {
+    "mission2/evidence/www.linkedin.com/requests.json": "49c192584e0d00a887cdf6bbfab0cc4a55b956ba7d6a32a341ac862157e392a0",
+    "mission2/evidence/www.linkedin.com/cookies.json": "8ae7cafe90f92b4e53d2ae743760a52ae122aac9545e84095f01e607526c2ca0",
+    "mission2/evidence/www.linkedin.com/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/www.linkedin.com/summary.json": "9a3396be85affa86d54ccc14e5d97fd400c9d02c62e9ef990ab71f551da24562",
+    "mission2/evidence/www.youtube.com/requests.json": "cb42616d7f47838b88ef8d334c8fbbd265fc96c8f9427fa0d818c8f0fe7b5064",
+    "mission2/evidence/www.youtube.com/cookies.json": "f85dbfdb4f5b1251a0fd40c53c4aba5fd845c17c5e7f17201f54d1e594f09ca4",
+    "mission2/evidence/www.youtube.com/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/www.youtube.com/summary.json": "6e590f6a004e68260df2ba28770a215b830320520099623556f7b4588fdb1bca",
+    "mission2/evidence/um6p.instructure.com/requests.json": "1ea9d89d39b4319aab37262dd0b9b3defe703742bbabcc2955e21ca762830e73",
+    "mission2/evidence/um6p.instructure.com/cookies.json": "36570c7cc4d0c6228fbe971ae947081ebb47c718cb542aec931ed4675140df54",
+    "mission2/evidence/um6p.instructure.com/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/um6p.instructure.com/summary.json": "50a5ec0cda4b73348442596877c8ad9912784a95a853b4b77ba735dc03ee1c66",
+    "mission2/evidence/tryhackme.com/requests.json": "db2cda30b38aab8c968a58e6ab041eadc1fe0cf474abd1024c026fed5a7e1c23",
+    "mission2/evidence/tryhackme.com/cookies.json": "56d339089b1565cd3381967d95b32e5dabd94adf69d871e530a92720c5167a52",
+    "mission2/evidence/tryhackme.com/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/tryhackme.com/summary.json": "56f8fb78168f3931ed12c08ca252010bc57eab3b3d7a025d8a0ea1a7292ff6ff",
+    "mission2/evidence/outlook.office.com/requests.json": "1b93186516f97a72f071e4b8dc8bb76ecf3107754a782202076ed74004eb4ba0",
+    "mission2/evidence/outlook.office.com/cookies.json": "fd7dec1dbc3a247566950794f6004292031b33bb2af512dda7594af3b3134a4c",
+    "mission2/evidence/outlook.office.com/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/outlook.office.com/summary.json": "3cf50ba338917542b932d7fc6633f692ed740ea4278669f8bae0fa7c8d60b70e",
+    "mission2/evidence/css-tricks.com/requests.json": "88251e3f76c374292ae1f65ad6228a29a2dab5793417c06b6cc530cc0d90ea32",
+    "mission2/evidence/css-tricks.com/cookies.json": "8282fc55a0c81136ca4a7e930bf0e29185eaab86d141ba20b5307351e550249a",
+    "mission2/evidence/css-tricks.com/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/css-tricks.com/summary.json": "e37c08ea7d742af48ff4ab6d7de0176ab7f8adb785934335e33e3d1f52e098ff",
+    "mission2/evidence/roadmap.sh/requests.json": "474c3cd94f4f294c1cad4524ff2fa48d3474d46b15737697455466d60e79d05f",
+    "mission2/evidence/roadmap.sh/cookies.json": "c9149820d2481d43f02aeb1aed8e27a1262f2b263bddcf19c02e8ae30485b291",
+    "mission2/evidence/roadmap.sh/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/roadmap.sh/summary.json": "e89a50d5bb92926305511893b7e112df30aaded7a53e201f7b5a46db432b6031",
+    "mission2/evidence/exercism.org/requests.json": "b6ef2dce80a5f8f35b06b5945c44649531706d0e840d1ec7224f7a7a0a6c075b",
+    "mission2/evidence/exercism.org/cookies.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "mission2/evidence/exercism.org/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/exercism.org/summary.json": "5c9442a370f74d0f63ea80054041e8d90657f2e952845b525238e01b6e2cd1bc",
+    "mission2/evidence/javascript.info/requests.json": "246ae04ca5cdb0c6f2dbff1b3442a9e18831b949ea5e3e585f30d2a0d6fabbf9",
+    "mission2/evidence/javascript.info/cookies.json": "8103690a45d35170861b97d2f0a3b061c21c6a05963bef7e1faadde45354eb1f",
+    "mission2/evidence/javascript.info/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/javascript.info/summary.json": "f0f06654c1ebd6de93b7131229d3eec3a0cc1a64b59f3541a1aaf61eef5d3e61",
+    "mission2/evidence/standardebooks.org/requests.json": "88e81112a14d55a7cee6c73598159429ac043a70590ed68b43b3d18195b681d2",
+    "mission2/evidence/standardebooks.org/cookies.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "mission2/evidence/standardebooks.org/metadata.json": "f832761abcc2deea5acaea48ff41140504130cdb101c2365f01b9d3d4cba5017",
+    "mission2/evidence/standardebooks.org/summary.json": "3b92220fdab701f908056c9fbf3f20cc798b9dc104aaaed0483a33b241173b92"
+  }
+}

@@ -1,0 +1,57 @@
+MISSION 2 - QUANTITATIVE WEBSITE AUDIT
+Measurement date: 2026-11-26
+
+SAMPLE AND METHOD
+Five user-selected daily-use sites: LinkedIn, YouTube, Canvas UM6P, TryHackMe and school Outlook.
+Five convenience-selected public comparison sites: CSS-Tricks, roadmap.sh, Exercism, JavaScript.info and Standard Ebooks. Real Python and Budget Bytes were initially attempted but returned security challenges; A List Apart returned HTTP 429. These sites were replaced before final group analysis and their raw evidence is retained. This availability-based selection can bias the sample. Four comparison sites concern programming or web development.
+All comparison sites rank 10,001-100,000 in Tranco list 947P2, generated 25 November 2026. This is not random or representative sampling. TryHackMe is itself inside that rank band, so group membership is not a strict high/low popularity split. The Canvas and Outlook ranks refer to instructure.com and office.com, not the institution or mailbox subdomain.
+
+Chromium 159.0.8154.6, Playwright 1.65.2, headless; 1365 x 768 viewport; en-US locale; Africa/Casablanca timezone. Each site used a fresh context with no login, no consent-button interaction, no scrolling, and service workers blocked. Native browser cookie defaults were retained. Network location was not independently verified; timezone is not geolocation. Navigation waited for DOMContentLoaded (30 s timeout), then observed 15 additional seconds. The total navigation duration can differ. One visit per site; no estimate of repeat-run uncertainty.
+
+METRIC DEFINITIONS
+Counts describe observed HTTP(S) request attempts, including failed requests. Requests with responses and distinct third-party domains with responses provide a separate conservative contact measure. A response is not proof that every attempted request succeeded. Non-HTTP traffic and browser-internal activity are excluded.
+First/third party is based on registrable domains with the bundled Public Suffix List and private suffixes enabled, relative to the final top-level page. Redirects remain included, so an initial navigation can become third-party relative to a login provider. A different domain can still belong to the same organization.
+Tracker-list matches use the archived Disconnect Advertising, Analytics, Social, FingerprintingInvasive and FingerprintingGeneral categories. Exact hosts and dot-delimited subdomains match; each request is counted once, even if listed in multiple categories. All first- and third-party requests are eligible. This is domain matching, not Disconnect's full blocking behavior; entity exceptions, URL-level rules and CNAME detection are not implemented. Matches do not prove a request tracks an individual. Other Disconnect categories are excluded.
+Cookie counts cover stored cookies at the end of observation, not attempted writes. Session cookies have no fixed expiry. Persistent lifetime values are remaining days from collection until expiry, not the original cookie Max-Age. Empty lifetime fields mean no persistent cookies. All cookies in the fresh context, including login/redirect cookies, are included.
+
+THREE DATA-SUPPORTED OBSERVATIONS
+1. Median distinct third-party domains attempted: daily-use 6, comparison 8. Response-confirmed medians are 6 and 8, respectively.
+2. Median stored cookies: daily-use 14, comparison 11. Across ten visits, the descriptive Spearman correlation between numeric Tranco rank and cookie count is -0.097. Higher numeric rank means lower popularity. This small convenience sample cannot establish a general relationship.
+3. TryHackMe had the largest observed request count (222), including 67 third-party requests and 30 tracker-list matches. Group median tracker-list matches were 3 and 2.
+
+INTERPRETATION AND REPORT QUESTIONS
+The first observation compares the groups' third-party domain activity, using both attempts and response-confirmed contacts. The second compares cookie counts and provides a descriptive rank association. These measurements describe the pages reached under this protocol. Security challenges, login redirects, content type, browser behavior and consent state limit comparisons and prevent attributing differences to popularity alone.
+
+Can these measurements alone establish GDPR non-compliance? No. Request/cookie counts do not establish processing purpose, whether a person is identifiable, a valid legal basis, transparency or territorial applicability. Consent is one possible GDPR legal basis. For device access, applicable ePrivacy/national rules and any strictly necessary exemption also need assessment. An auditor would need cookie purposes, transmitted data, notices, consent timing and applicable jurisdiction before a legal conclusion. Sources: GDPR Articles 5, 6 and 12-13; EDPB FAQ below.
+
+OBSERVED PAGE LIMITATIONS
+- LinkedIn: Security challenge; title: Just a moment...; failed requests: 1.
+- YouTube: Public page; title: YouTube; failed requests: 1.
+- Canvas UM6P: Login page; title: Sign in to your account; failed requests: 0.
+- TryHackMe: Public page; title: Learn Cyber Security | TryHackMe Cyber Training; failed requests: 0.
+- Outlook School: Login page; title: Sign in to your account; failed requests: 1.
+- CSS-Tricks: Public page; title: CSS-Tricks - Learning for front-end designers and developers; failed requests: 0.
+- roadmap.sh: Public page; title: Developer Roadmaps - roadmap.sh; failed requests: 0.
+- Exercism: Public page; title: Exercism; failed requests: 0.
+- JavaScript.info: Public page; title: The Modern JavaScript Tutorial; failed requests: 1.
+- Standard Ebooks: Public page; title: Standard Ebooks: Free and liberated ebooks, carefully produced for the true book lover; failed requests: 0.
+
+FILES
+results.csv: ten rows containing all requested measurements and quality flags.
+mission2.xlsx: readable network and cookie tables, plus formula-based group medians.
+group_statistics.csv: mean, median, minimum and maximum by group.
+group_comparison.png: group medians for total requests, third-party requests and list matches.
+requests_by_site.png: first/third-party request distribution for all ten sites.
+Raw evidence, screenshots and browser metadata are retained in mission2/evidence; frozen source datasets and checksums are in mission2/sources.
+
+REPRODUCING
+From /home/ilyass/gdpr, activate .venv and run: python mission2.py --collect
+Existing site evidence is reused, not overwritten. To make a new measurement, preserve this folder and use a fresh evidence directory in the script. Then run: python analyze_mission2.py
+The workbook is a presentation of this saved measurement, not a live crawler.
+
+REFERENCES
+Tranco list 947P2: https://tranco-list.eu/list/947P2
+Le Pochat et al. (2019), Tranco: A Research-Oriented Top Sites Ranking Hardened Against Manipulation. https://doi.org/10.14722/ndss.2019.23386
+Disconnect tracking-protection dataset (CC BY-NC-SA 4.0): https://github.com/disconnectme/disconnect-tracking-protection
+GDPR: https://eur-lex.europa.eu/eli/reg/2016/679/ojv
+EDPB FAQ: https://www.edpb.europa.eu/contact/frequently-asked-questions_en

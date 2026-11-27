@@ -1,0 +1,563 @@
+[
+  {
+    "id": 1,
+    "time_utc": "2026-11-26T10:19:51.552958+00:00",
+    "url": "https://javascript.info/",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 2,
+    "time_utc": "2026-11-26T10:19:51.901801+00:00",
+    "url": "https://javascript.info/pack/styles.48f6a3ffa30e6e876c44.css",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 3,
+    "time_utc": "2026-11-26T10:19:51.902705+00:00",
+    "url": "https://fonts.googleapis.com/css?family=Open+Sans:bold,italic,bolditalic",
+    "method": "GET",
+    "host": "fonts.googleapis.com",
+    "party": "third",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 4,
+    "time_utc": "2026-11-26T10:19:51.903473+00:00",
+    "url": "https://javascript.info/pack/init.d7b453b8d96458d1feb5.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 5,
+    "time_utc": "2026-11-26T10:19:51.904229+00:00",
+    "url": "https://javascript.info/pack/frontpage.11cace637038da956f0a.css",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 6,
+    "time_utc": "2026-11-26T10:19:51.904972+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_en.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 7,
+    "time_utc": "2026-11-26T10:19:51.905731+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_en-white.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 8,
+    "time_utc": "2026-11-26T10:19:51.924915+00:00",
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "method": "GET",
+    "host": "static.cloudflareinsights.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "blocked",
+    "status": null,
+    "failure": "net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "tracker_matches": [
+      {
+        "listed_domain": "cloudflareinsights.com",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "Cloudflare"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "time_utc": "2026-11-26T10:19:51.968900+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_small_en.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 10,
+    "time_utc": "2026-11-26T10:19:51.980352+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_small_en-white.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 11,
+    "time_utc": "2026-11-26T10:19:52.036023+00:00",
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-2LWB61WGYJ",
+    "method": "GET",
+    "host": "www.googletagmanager.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 12,
+    "time_utc": "2026-11-26T10:19:52.067787+00:00",
+    "url": "https://mc.yandex.ru/metrika/watch.js",
+    "method": "GET",
+    "host": "mc.yandex.ru",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "blocked",
+    "status": null,
+    "failure": "net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "tracker_matches": [
+      {
+        "listed_domain": "mc.yandex.ru",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Yandex"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "time_utc": "2026-11-26T10:19:52.069447+00:00",
+    "url": "https://javascript.info/pack/head.7d86a9aecbe0364c12ff.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 14,
+    "time_utc": "2026-11-26T10:19:52.070207+00:00",
+    "url": "https://javascript.info/pack/tutorial.7713ed19b475b96cf81b.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 15,
+    "time_utc": "2026-11-26T10:19:52.071025+00:00",
+    "url": "https://javascript.info/pack/frontpage.e24088ee6d9ec0c07033.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 16,
+    "time_utc": "2026-11-26T10:19:52.071814+00:00",
+    "url": "https://javascript.info/pack/footer.d85b74e999a90f5a009c.js",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 17,
+    "time_utc": "2026-11-26T10:19:52.075904+00:00",
+    "url": "https://javascript.info/pack/icons.2316dced6b408229c4f8.woff",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 18,
+    "time_utc": "2026-11-26T10:19:52.077483+00:00",
+    "url": "https://javascript.info/img/sitetoolbar__logo_en.svg",
+    "method": "GET",
+    "host": "javascript.info",
+    "party": "first",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 19,
+    "time_utc": "2026-11-26T10:19:52.093617+00:00",
+    "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4gaVI.woff2",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 20,
+    "time_utc": "2026-11-26T10:19:52.158564+00:00",
+    "url": "https://javascriptinfo.disqus.com/embed.js",
+    "method": "GET",
+    "host": "javascriptinfo.disqus.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "blocked",
+    "status": null,
+    "failure": "net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "tracker_matches": [
+      {
+        "listed_domain": "disqus.com",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Disqus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "time_utc": "2026-11-26T10:19:52.180868+00:00",
+    "url": "https://www.google.com/recaptcha/api.js?onload=captchaCallback&render=explicit",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 22,
+    "time_utc": "2026-11-26T10:19:52.318796+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 23,
+    "time_utc": "2026-11-26T10:19:52.449822+00:00",
+    "url": "https://analytics.google.com/g/collect?v=2&tid=G-2LWB61WGYJ&gtm=45je6bh1v9135769872za208zd9135769872xf1&_p=1795688392066&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAACAC&cid=1058137971.1795688392&frm=0&ibt=1&ir=1&ngs=1&pscdl=noapi&rcb=10&sr=1365x768&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795688392&sct=1&seg=0&dl=https%3A%2F%2Fjavascript.info%2F&dt=The%20Modern%20JavaScript%20Tutorial&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=895",
+    "method": "POST",
+    "host": "analytics.google.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "blocked",
+    "status": null,
+    "failure": "net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "tracker_matches": [
+      {
+        "listed_domain": "analytics.google.com",
+        "classifications": [
+          {
+            "category": "Analytics",
+            "owner": "Google"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "time_utc": "2026-11-26T10:19:52.450773+00:00",
+    "url": "https://stats.g.doubleclick.net/g/collect?v=2&ngs=1&ibt=1&tid=G-2LWB61WGYJ&cid=1058137971.1795688392&gtm=45je6bh1v9135769872za208zd9135769872xf1&rcb=10&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034",
+    "method": "POST",
+    "host": "stats.g.doubleclick.net",
+    "party": "third",
+    "resource_type": "ping",
+    "route_action": "blocked",
+    "status": null,
+    "failure": "net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "tracker_matches": [
+      {
+        "listed_domain": "doubleclick.net",
+        "classifications": [
+          {
+            "category": "Advertising",
+            "owner": "Google"
+          },
+          {
+            "category": "FingerprintingGeneral",
+            "owner": "Google"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "time_utc": "2026-11-26T10:19:52.451244+00:00",
+    "url": "https://www.google.co.ma/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&ngs=1&ibt=1&tid=G-2LWB61WGYJ&cid=1058137971.1795688392&gtm=45je6bh1v9135769872za208zd9135769872xf1&rcb=10&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&z=1906664571",
+    "method": "GET",
+    "host": "www.google.co.ma",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 26,
+    "time_utc": "2026-11-26T10:19:52.452740+00:00",
+    "url": "https://www.google.com/g/collect?v=2&tid=G-2LWB61WGYJ&gtm=45je6bh1v9135769872za208zd9135769872xf1&_p=1795688392066&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAACAC&cid=1058137971.1795688392&frm=0&ibt=1&ir=1&ngs=1&pscdl=noapi&rcb=10&sr=1365x768&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795688392&sct=1&seg=0&dl=https%3A%2F%2Fjavascript.info%2F&dt=The%20Modern%20JavaScript%20Tutorial&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=895&gaf=1",
+    "method": "POST",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "fetch",
+    "route_action": "continued",
+    "status": 204,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 27,
+    "time_utc": "2026-11-26T10:19:52.607077+00:00",
+    "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfmLAEVAAAAAJMykMnf7aY8nkyTRmYi2ynx51R1&co=aHR0cHM6Ly9qYXZhc2NyaXB0LmluZm86NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=s2kkzebx665a",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 28,
+    "time_utc": "2026-11-26T10:19:52.678846+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "stylesheet",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 29,
+    "time_utc": "2026-11-26T10:19:52.679582+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 30,
+    "time_utc": "2026-11-26T10:19:52.934631+00:00",
+    "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "script",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 31,
+    "time_utc": "2026-11-26T10:19:52.942698+00:00",
+    "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 32,
+    "time_utc": "2026-11-26T10:19:52.943517+00:00",
+    "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "method": "GET",
+    "host": "fonts.gstatic.com",
+    "party": "third",
+    "resource_type": "font",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 33,
+    "time_utc": "2026-11-26T10:19:52.991195+00:00",
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "other",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 34,
+    "time_utc": "2026-11-26T10:19:53.263102+00:00",
+    "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&k=6LfmLAEVAAAAAJMykMnf7aY8nkyTRmYi2ynx51R1&bft=0dAFcWeA5kA67nbf1U30v_EEKdyMnXVybK5r8DrfGOPfmTSRI3u8ubumUIPm8EjEQhIzhRhy-xBk4H18MX8ZhLd5-byZpHNB40Bg",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "document",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 35,
+    "time_utc": "2026-11-26T10:19:53.442995+00:00",
+    "url": "https://www.google.com/recaptcha/api2/reload?k=6LfmLAEVAAAAAJMykMnf7aY8nkyTRmYi2ynx51R1",
+    "method": "POST",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "xhr",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 36,
+    "time_utc": "2026-11-26T10:19:53.684710+00:00",
+    "url": "https://www.gstatic.com/recaptcha/api2/refresh_2x.png",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 37,
+    "time_utc": "2026-11-26T10:19:53.685378+00:00",
+    "url": "https://www.gstatic.com/recaptcha/api2/audio_2x.png",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 38,
+    "time_utc": "2026-11-26T10:19:53.685789+00:00",
+    "url": "https://www.gstatic.com/recaptcha/api2/info_2x.png",
+    "method": "GET",
+    "host": "www.gstatic.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  },
+  {
+    "id": 39,
+    "time_utc": "2026-11-26T10:19:53.686169+00:00",
+    "url": "https://www.google.com/recaptcha/api2/payload?p=06AFcWeA7CfJNQykWG9O7p07B2RQYNOXG9X7hCwl7GDEzENJvYIlCsRumPfSM10JJl7XiN_OUvmhp823FuNSAZteOhjVDj-i6G2xJvQE_eM--sCQ1Ah86hYOR0-3OucYbQTXYa3OU6M9Kdosvp6d4lU9_689kRZIPzGchUknvqAPEBeNquPFbo5oux8cIf_aTlV2qCAu4LdfnMffF0CnmOU0QpUWl3cPdKgg&k=6LfmLAEVAAAAAJMykMnf7aY8nkyTRmYi2ynx51R1",
+    "method": "GET",
+    "host": "www.google.com",
+    "party": "third",
+    "resource_type": "image",
+    "route_action": "continued",
+    "status": 200,
+    "failure": null,
+    "tracker_matches": []
+  }
+]

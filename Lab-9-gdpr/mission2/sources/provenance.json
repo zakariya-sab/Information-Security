@@ -1,0 +1,33 @@
+{
+  "tranco.csv": {
+    "url": "https://tranco-list.eu/download/947P2/1000000",
+    "downloaded_utc": "2026-11-26T09:31:00.712809+00:00",
+    "sha256": "6188a23d4432ecc49857edf07f6a492144f7e01480b3e9060f1dfcab6559e5cd",
+    "last_modified": "Wed, 25 Nov 2026 23:00:03 GMT"
+  },
+  "disconnect.json": {
+    "url": "https://raw.githubusercontent.com/disconnectme/disconnect-tracking-protection/master/services.json",
+    "downloaded_utc": "2026-11-26T09:31:00.883101+00:00",
+    "sha256": "de153048114393ef0c86635a861a31da7a5a548412a0b62634219517a3ec0eeb",
+    "last_modified": null
+  },
+  "selection": {
+    "tranco_list_id": "947P2",
+    "list_generated": "2026-11-25",
+    "method": "Convenience selection of familiar public sites within ranks 10001-100000; replace inaccessible comparison pages, retain user-selected daily-use sites.",
+    "excluded_attempts": [
+      {
+        "domain": "realpython.com",
+        "reason": "Security challenge, HTTP 403"
+      },
+      {
+        "domain": "budgetbytes.com",
+        "reason": "Security challenge, HTTP 403"
+      },
+      {
+        "domain": "alistapart.com",
+        "reason": "Rate limit, HTTP 429; no retry"
+      }
+    ]
+  }
+}

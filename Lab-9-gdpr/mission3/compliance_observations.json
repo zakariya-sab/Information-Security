@@ -1,0 +1,39 @@
+[
+  {
+    "title": "Advertising-related cookie before any recorded consent action",
+    "classification": "Potential issue",
+    "technical_evidence": "TryHackMe's fresh context stored first-party _fbp with about 90 days remaining. The crawl metadata records consent_action=none and login=false. The saved page text shows Cookie Settings and Allow All. The cookie value was not retained, and its exact write time was not captured.",
+    "possible_processing": "A browser identifier could support advertising measurement and association of visits. Meta's documentation supports the cookie's likely role; this capture does not prove that its value was sent to Meta.",
+    "relevant_requirements": "GDPR Arts. 4(1), 5(1)(a), 6 and 12-13; Arts. 4(11) and 7 if consent is relied on. Device-access consent must also be assessed under applicable ePrivacy/national law.",
+    "additional_evidence": "Verify visitor location and legal applicability, exact cookie-write timing, consent configuration, vendor requests and values, actual purpose, lawful basis, retention and notices. Repeat comparable fresh-profile no-choice, reject and accept visits in the applicable jurisdiction. No rejection experiment was performed here.",
+    "recommended_control": "If consent is required, gate the relevant tags until a valid choice and verify rejection and withdrawal. Document vendor purposes and retention.",
+    "evidence_refs": [
+      "mission2/evidence/tryhackme.com/cookies.json: _fbp",
+      "mission2/evidence/tryhackme.com/metadata.json",
+      "mission2/evidence/tryhackme.com/page_text.txt"
+    ],
+    "sources": [
+      "S1",
+      "S10",
+      "S11"
+    ]
+  },
+  {
+    "title": "Identifier-named fields in a first-party analytics POST",
+    "classification": "Inconclusive",
+    "technical_evidence": "TryHackMe request 162 was POST /api/v2/analytics/anonymous-page-view and received HTTP 200. Extracted body keys include anonymousId and device_id. The inventory also contains ajs_anonymous_id, but no body or cookie values were retained.",
+    "possible_processing": "Potential association of page views with a browser or device. A field called anonymousId can be pseudonymous rather than anonymous. It is unknown whether these particular fields were empty or matched the cookie.",
+    "relevant_requirements": "GDPR Art. 4(1) concerns identifiability; Arts. 5(1)(a), 6 and 12-13 concern lawful and transparent processing. Consent validity matters if consent is the claimed basis.",
+    "additional_evidence": "Inspect a controlled capture of the field values, test persistence and cookie linkage, and review server-side uses, recipient access, retention, purposes and the applicable lawful basis. HTTP 200 alone does not prove storage or profiling.",
+    "recommended_control": "Minimize analytics identifiers and define retention. Explain any visitor linkage accurately in the notice; verify that implementation matches its stated basis.",
+    "evidence_refs": [
+      "mission2/evidence/tryhackme.com/requests.json: id=162",
+      "mission2/evidence/tryhackme.com/cookies.json: ajs_anonymous_id"
+    ],
+    "sources": [
+      "S2",
+      "S8",
+      "S10"
+    ]
+  }
+]

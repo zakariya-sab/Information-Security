@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "time_utc": "2026-11-26T09:35:46.182779+00:00",
+    "url": "https://alistapart.com/",
+    "method": "GET",
+    "host": "alistapart.com",
+    "resource_type": "document",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 429,
+    "failure": null,
+    "party": "first",
+    "tracker_list_matches": []
+  }
+]

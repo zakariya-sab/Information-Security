@@ -1,0 +1,229 @@
+👋
+Learning to code? Check out our new dedicated beginners platform -
+Jiki!
+Learn
+Discover
+Contribute
+More
+Sign up
+Log in
+Get 
+really good at programming.
+
+Develop fluency in 85 programming languages with our unique blend of learning, practice and mentoring. Exercism is fun, effective and 100% free, forever.
+
+Sign up for free
+Explore languages
+
+is an independent, community funded, not-for-profit organisation.
+
+Learn more
+Explore and get fluent
+ in
+85 programming languages
+Python
+854,396 students
+JavaScript
+497,292 students
+Java
+286,367 students
+C++
+206,669 students
+C#
+187,860 students
+Go
+168,326 students
+C
+165,680 students
+Rust
+142,228 students
+TypeScript
+98,383 students
+Bash
+86,654 students
+PHP
+65,231 students
+Ruby
+63,010 students
+See all 85 Language Tracks
+Over 8,953 coding exercises.
+
+From "Allergies" to "Zebra Puzzle".
+
+Learn by doing. Get better at programming through fun coding exercises that build your understanding of concepts.
+
+Allergies
+
+Given a person's allergy score, determine whether or not they're allergic to a given item, and their full list of allergies.
+
++40 more
+Queen Attack
+
+Given the position of two queens on a chess board, indicate whether or not they are positioned so that they can attack each other
+
++60 more
+Zebra Puzzle
+
+Which of the residents drinks water? Who owns the zebra? Can you solve the Zebra Puzzle with code?
+
++70 more
+Write code locally, in your own space
+
+Exercism is primarily built as a CLI-first tool. Download and submit exercises right from your terminal.
+
+Use the Exercism in-browser editor
+
+Don't spend hours installing a language locally just to try it out. We support all 85 of our programming languages in our in-browser editor.
+
+Get automated analysis on your code
+
+Not quite sure how well you've done? We run automatic analysis on your solutions to give you quick feedback and points of improvement.
+
+Deepen your knowledge with human mentoring, for free.
+
+Discover new and exciting ways to approach an exercise by getting mentored on it. Become more familiar with the conventions, idioms and opinions of a particular programming language.
+
+Why mentoring?
+You don't know what you don't know
+
+When learning a new language, the hardest part is not being aware of the gaps in your knowledge. Our mentors can look at your code and immediately see the ideas you're not familiar with and give you a level-up by unlocking new knowledge.
+
+Learn language-specific conventions
+
+Becoming fluent in a language is more than being able to write code in it - it's about being able to think in that language. Our mentors will help guide you to how to reshape your thinking to write idiomatic code.
+
+Learning with others is fun
+
+Getting feedback from real people is an amazingly exciting way to learn. And becoming a mentor and giving feedback yourself is an even bigger step forward. So complete the circle - be mentored and mentor 🎉
+
+Code practice and mentorship for everyone
+
+Develop fluency in 85 programming languages with our unique blend of learning, practice and mentoring. Exercism is fun, effective and 100% free, forever.
+
+Sign up for free
+Explore languages
+Editions
+Exercism
+Learn to Code with Jiki
+Exercism for Teams
+Exercism Research
+About
+About Exercism
+Our team
+Contributors
+Partners
+Individual supporters
+Get involved
+Exercism Insiders
+Contribute
+Mentor
+Donate
+Legal & policies
+Terms of usage
+Privacy policy
+Cookie policy
+Code of conduct
+Accessibility statement
+Keep in touch
+Exercism's blog
+Discuss on GitHub
+Contact us
+Report abuse
+Get help
+Exercism's Docs
+Getting started
+FAQs
+Installing the CLI
+Interactive CLI Walkthrough
+Our programming language tracks
+8th
+ABAP
+ARM64 Assembly
+Arturo
+AWK
+Ballerina
+Bash
+Batch Script
+C
+C#
+C++
+Cairo
+CFML
+Clojure
+COBOL
+CoffeeScript
+Common Lisp
+Crystal
+D
+Dart
+Delphi Pascal
+Elixir
+Elm
+Emacs Lisp
+Erlang
+Euphoria
+F#
+Factor
+Fortran
+Free Pascal
+Futhark
+GDScript
+Gleam
+Go
+Groovy
+Haskell
+Idris
+Java
+JavaScript
+jq
+Julia
+Kotlin
+Lean
+Lisp Flavoured Erlang
+Lua
+MIPS Assembly
+MoonScript
+Nim
+Objective-C
+OCaml
+Odin
+Perl
+Pharo
+PHP
+PowerShell
+Prolog
+PureScript
+Pyret
+Python
+R
+Racket
+Raku
+ReasonML
+Red
+ReScript
+Roc
+Ruby
+Rust
+Scala
+Scheme
+SQLite
+Standard ML
+Swift
+Tcl
+TypeScript
+Uiua
+Unison
+V
+Vim script
+Visual Basic
+WebAssembly
+Wren
+x86-64 Assembly
+YAMLScript
+Zig
+Want to add a language track to Exercism?
+
+Start a new topic in the forum and let's discuss it.
+
+Exercism is a not-for-profit organisation registered in the UK. Its trustees are Katrina Owen, Jeremy Walker and Erik Schierboom.
+© 2026 Exercism

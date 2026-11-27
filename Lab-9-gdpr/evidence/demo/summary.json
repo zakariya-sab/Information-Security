@@ -1,0 +1,22 @@
+{
+  "url": "https://example.com",
+  "final_url": "https://example.com/",
+  "title": "Example Domain",
+  "group": "demo",
+  "measurement_utc": "2026-11-26T09:08:45.986605+00:00",
+  "total_requests": 2,
+  "first_party_requests": 2,
+  "third_party_requests": 0,
+  "distinct_third_party_domains": 0,
+  "distinct_third_party_hosts": 0,
+  "requests_with_response": 2,
+  "failed_requests": 0,
+  "tracker_matches": null,
+  "total_cookies": 0,
+  "first_party_cookies": 0,
+  "third_party_cookies": 0,
+  "session_cookies": 0,
+  "persistent_cookies": 0,
+  "median_remaining_days": null,
+  "max_remaining_days": null
+}

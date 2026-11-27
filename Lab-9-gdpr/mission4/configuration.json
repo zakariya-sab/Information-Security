@@ -1,0 +1,44 @@
+{
+  "protection_product": "LabShield",
+  "protection_version": "1.0",
+  "implementation": "Custom Playwright domain route blocker; not the Disconnect browser extension.",
+  "list_source": "https://github.com/disconnectme/disconnect-tracking-protection",
+  "list_snapshot": "mission2/sources/disconnect.json",
+  "list_downloaded_date": "2026-11-26",
+  "list_sha256": "de153048114393ef0c86635a861a31da7a5a548412a0b62634219517a3ec0eeb",
+  "categories": [
+    "Advertising",
+    "Analytics",
+    "Social",
+    "FingerprintingInvasive",
+    "FingerprintingGeneral"
+  ],
+  "rule": "Block only third-party requests whose host equals a listed domain or a dot-delimited subdomain. No entity exceptions, URL-path rules or CNAME uncloaking.",
+  "party_rule": "Registrable domain relative to requested site; private suffixes included. Chosen sites are checked for cross-domain redirects.",
+  "baseline": "Fresh baseline visits use a pass-through route; original Mission 2 baseline is retained separately.",
+  "headless": true,
+  "viewport": [
+    1365,
+    768
+  ],
+  "locale": "en-US",
+  "timezone": "Africa/Casablanca",
+  "network_location": "Not independently verified",
+  "service_workers": "blocked in both conditions",
+  "cache": "Routing enabled in both conditions, disabling HTTP cache",
+  "wait_after_domcontentloaded_seconds": 15,
+  "navigation_timeout_seconds": 30,
+  "fresh_context_each_visit": true,
+  "consent_action": "none",
+  "login": false,
+  "order": "baseline then protected for each site; one pair per site",
+  "playwright_version": "1.65.2",
+  "tldextract_version": "5.4.0",
+  "limitations": [
+    "Routing may not re-intercept redirect hops. Non-intercepted requests are recorded separately.",
+    "Response-confirmed hosts are a conservative contacted-host measure, not a packet-level audit.",
+    "A continued route or an attempt is not proof of successful transmission.",
+    "Script, iframe and page layout checks are observational; login, media playback and workflows are not exercised."
+  ],
+  "browser": "Chromium 159.0.8154.6"
+}

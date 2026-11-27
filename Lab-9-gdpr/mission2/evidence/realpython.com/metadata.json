@@ -1,0 +1,39 @@
+{
+  "browser": "chromium",
+  "browser_version": "159.0.8154.6",
+  "playwright_version": "1.65.2",
+  "tldextract_version": "5.4.0",
+  "psl": "tldextract bundled snapshot, private suffixes included",
+  "headless": true,
+  "locale": "en-US",
+  "timezone": "Africa/Casablanca",
+  "viewport": [
+    1365,
+    768
+  ],
+  "wait_after_domcontentloaded_seconds": 15,
+  "fresh_context": true,
+  "service_workers": "blocked",
+  "consent_action": "none",
+  "login": false,
+  "errors": [],
+  "limitations": [
+    "Requests are observed attempts, not proof of transmission.",
+    "Cookie lifetimes are remaining lifetimes at collection.",
+    "Stored cookies do not capture all attempted writes.",
+    "Tracker matching is not configured by this base collector; see Mission 2 enrichment.",
+    "Cookie values and raw POST bodies are omitted; URLs may contain identifiers."
+  ],
+  "tracker_source": "../../sources/disconnect.json",
+  "tracker_categories": [
+    "Advertising",
+    "Analytics",
+    "Social",
+    "FingerprintingInvasive",
+    "FingerprintingGeneral"
+  ],
+  "tracker_rule": "Request host equals listed domain or a dot-delimited subdomain; count each request once. All parties included. No entity exceptions or URL-path rules.",
+  "party_rule": "Registrable domain relative to final top-level URL, including private PSL suffixes. All navigation requests retained, including redirects.",
+  "collection_network_location": "Not independently verified; timezone setting does not establish visitor location.",
+  "cookie_lifetime_definition": "Remaining expiry minus collection time in days, not original Max-Age."
+}

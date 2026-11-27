@@ -1,0 +1,13 @@
+group,metric,n,mean,median,minimum,maximum
+daily_use,total_requests,5,88.4,37,11,222
+daily_use,third_party_requests,5,48.8,35,7,104
+daily_use,distinct_third_party_domains,5,9.8,6,1,28
+daily_use,distinct_third_party_domains_with_response,5,9.8,6,1,28
+daily_use,tracker_matches,5,7.4,3,0,30
+daily_use,total_cookies,5,15,14,3,31
+tranco_comparison,total_requests,5,105,105,24,188
+tranco_comparison,third_party_requests,5,29.4,26,0,89
+tranco_comparison,distinct_third_party_domains,5,8.2,8,0,20
+tranco_comparison,distinct_third_party_domains_with_response,5,7.8,8,0,18
+tranco_comparison,tracker_matches,5,14.6,2,0,54
+tranco_comparison,total_cookies,5,10.8,11,0,25

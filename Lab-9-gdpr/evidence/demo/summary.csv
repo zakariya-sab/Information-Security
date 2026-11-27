@@ -1,0 +1,2 @@
+url,final_url,title,group,measurement_utc,total_requests,first_party_requests,third_party_requests,distinct_third_party_domains,distinct_third_party_hosts,requests_with_response,failed_requests,tracker_matches,total_cookies,first_party_cookies,third_party_cookies,session_cookies,persistent_cookies,median_remaining_days,max_remaining_days
+https://example.com,https://example.com/,Example Domain,demo,2026-11-26T09:08:45.986605+00:00,2,2,0,0,0,2,0,,0,0,0,0,0,,

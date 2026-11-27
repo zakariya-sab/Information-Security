@@ -1,0 +1,83 @@
+[
+  {
+    "name": "__Secure-YNID",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1811240359.524011,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://youtube.com",
+    "_crHasCrossSiteAncestor": false,
+    "value_length": 303,
+    "party": "first"
+  },
+  {
+    "name": "GPS",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1795690159.524068,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax",
+    "value_length": 1,
+    "party": "first"
+  },
+  {
+    "name": "YSC",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "value_length": 11,
+    "party": "first"
+  },
+  {
+    "name": "__Secure-ROLLOUT_TOKEN",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1811240359.524124,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://youtube.com",
+    "_crHasCrossSiteAncestor": false,
+    "value_length": 44,
+    "party": "first"
+  },
+  {
+    "name": "VISITOR_INFO1_LIVE",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1811240359.524154,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "value_length": 11,
+    "party": "first"
+  },
+  {
+    "name": "VISITOR_PRIVACY_METADATA",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1811240359.524171,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "value_length": 20,
+    "party": "first"
+  },
+  {
+    "name": "PREF",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1830248360.72091,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax",
+    "value_length": 20,
+    "party": "first"
+  }
+]

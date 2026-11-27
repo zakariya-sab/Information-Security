@@ -1,0 +1,35 @@
+[
+  {
+    "name": "_GRECAPTCHA",
+    "domain": "www.google.com",
+    "path": "/recaptcha",
+    "expires": 1811240393.605907,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "value_length": 89,
+    "party": "third"
+  },
+  {
+    "name": "_ga_2LWB61WGYJ",
+    "domain": ".javascript.info",
+    "path": "/",
+    "expires": 1830248392.445154,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax",
+    "value_length": 45,
+    "party": "first"
+  },
+  {
+    "name": "_ga",
+    "domain": ".javascript.info",
+    "path": "/",
+    "expires": 1830248392.445649,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax",
+    "value_length": 27,
+    "party": "first"
+  }
+]

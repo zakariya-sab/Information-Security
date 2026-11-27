@@ -1,0 +1,110 @@
+[
+  {
+    "group": "daily_use",
+    "metric": "total_requests",
+    "n": 5,
+    "mean": 88.4,
+    "median": 37,
+    "minimum": 11,
+    "maximum": 222
+  },
+  {
+    "group": "daily_use",
+    "metric": "third_party_requests",
+    "n": 5,
+    "mean": 48.8,
+    "median": 35,
+    "minimum": 7,
+    "maximum": 104
+  },
+  {
+    "group": "daily_use",
+    "metric": "distinct_third_party_domains",
+    "n": 5,
+    "mean": 9.8,
+    "median": 6,
+    "minimum": 1,
+    "maximum": 28
+  },
+  {
+    "group": "daily_use",
+    "metric": "distinct_third_party_domains_with_response",
+    "n": 5,
+    "mean": 9.8,
+    "median": 6,
+    "minimum": 1,
+    "maximum": 28
+  },
+  {
+    "group": "daily_use",
+    "metric": "tracker_matches",
+    "n": 5,
+    "mean": 7.4,
+    "median": 3,
+    "minimum": 0,
+    "maximum": 30
+  },
+  {
+    "group": "daily_use",
+    "metric": "total_cookies",
+    "n": 5,
+    "mean": 15,
+    "median": 14,
+    "minimum": 3,
+    "maximum": 31
+  },
+  {
+    "group": "tranco_comparison",
+    "metric": "total_requests",
+    "n": 5,
+    "mean": 105,
+    "median": 105,
+    "minimum": 24,
+    "maximum": 188
+  },
+  {
+    "group": "tranco_comparison",
+    "metric": "third_party_requests",
+    "n": 5,
+    "mean": 29.4,
+    "median": 26,
+    "minimum": 0,
+    "maximum": 89
+  },
+  {
+    "group": "tranco_comparison",
+    "metric": "distinct_third_party_domains",
+    "n": 5,
+    "mean": 8.2,
+    "median": 8,
+    "minimum": 0,
+    "maximum": 20
+  },
+  {
+    "group": "tranco_comparison",
+    "metric": "distinct_third_party_domains_with_response",
+    "n": 5,
+    "mean": 7.8,
+    "median": 8,
+    "minimum": 0,
+    "maximum": 18
+  },
+  {
+    "group": "tranco_comparison",
+    "metric": "tracker_matches",
+    "n": 5,
+    "mean": 14.6,
+    "median": 2,
+    "minimum": 0,
+    "maximum": 54
+  },
+  {
+    "group": "tranco_comparison",
+    "metric": "total_cookies",
+    "n": 5,
+    "mean": 10.8,
+    "median": 11,
+    "minimum": 0,
+    "maximum": 25
+  }
+]

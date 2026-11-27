@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "time_utc": "2026-11-26T09:34:08.387848+00:00",
+    "url": "https://www.budgetbytes.com/",
+    "method": "GET",
+    "host": "www.budgetbytes.com",
+    "resource_type": "document",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 307,
+    "failure": null,
+    "party": "first",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 2,
+    "time_utc": "2026-11-26T09:34:08.630961+00:00",
+    "url": "https://www.budgetbytes.com/",
+    "method": "GET",
+    "host": "www.budgetbytes.com",
+    "resource_type": "document",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 403,
+    "failure": null,
+    "party": "first",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 3,
+    "time_utc": "2026-11-26T09:34:08.705597+00:00",
+    "url": "https://www.budgetbytes.com/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a607e5481923785a",
+    "method": "GET",
+    "host": "www.budgetbytes.com",
+    "resource_type": "script",
+    "query_keys": [
+      "ray"
+    ],
+    "post_keys": [],
+    "status": 200,
+    "failure": null,
+    "party": "first",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 4,
+    "time_utc": "2026-11-26T09:34:08.958968+00:00",
+    "url": "https://challenges.cloudflare.com/turnstile/v0/g/b9d4778be3d9/api.js?onload=_d197e846efcb66e7ac724c0b&render=explicit",
+    "method": "GET",
+    "host": "challenges.cloudflare.com",
+    "resource_type": "script",
+    "query_keys": [
+      "onload",
+      "render"
+    ],
+    "post_keys": [],
+    "status": 200,
+    "failure": null,
+    "party": "third",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 5,
+    "time_utc": "2026-11-26T09:34:08.986296+00:00",
+    "url": "https://www.budgetbytes.com/cdn-cgi/challenge-platform/h/g/fo/3642271688:1795681213:e6YJU6it38lJh7S6fb9uxwgvf4PZGMb7dlwxfSn6ySo/a607e5481923785a/M5uS0wHb7cRvPhn1HW4QaxLYeDgIsYD9sKSO5SYgQTA-1795685648-1.2.1.1-.bSczNUZSUmQLK41N3ZSXL8yciuONwKtVKrcQ4s3cB1qDi7.1lVIGnpnJr9EiFtc",
+    "method": "POST",
+    "host": "www.budgetbytes.com",
+    "resource_type": "xhr",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 200,
+    "failure": null,
+    "party": "first",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 6,
+    "time_utc": "2026-11-26T09:34:09.143286+00:00",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/k0y5x/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+    "method": "GET",
+    "host": "challenges.cloudflare.com",
+    "resource_type": "document",
+    "query_keys": [
+      "lang"
+    ],
+    "post_keys": [],
+    "status": 200,
+    "failure": null,
+    "party": "third",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 7,
+    "time_utc": "2026-11-26T09:34:09.448513+00:00",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3844902195:1795681215:RhbvefoNNyOJ9XIO-arc_wJZe_-ZSBd1rqlbnZqz7vg/a607e54b9c4ecbde/CqUIWNKBNvRvXOp1_wUR-_v3kI8BsM5CBmBHdZM-rBBo2mXZp91Wr-N4YIve5kl7LeFqJVvqy1cGi9zYplCCBIPx7GY70u_byRRu8PEWiTUFBJolG7GMLDjFARtu2yMbRQ",
+    "method": "POST",
+    "host": "challenges.cloudflare.com",
+    "resource_type": "xhr",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 200,
+    "failure": null,
+    "party": "third",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 8,
+    "time_utc": "2026-11-26T09:34:09.876441+00:00",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a607e54b9c4ecbde/1795685649485/0f76a601d05a82e29b11f12abda6a10c6d47aca4a360acae35a953e09ac90142/CtzF87lFcNDMGA8PdxzKNPzFZ8k30as3yHg_GQmP-VY6xp5u42E6G4C7A007plS_7oi84Miqdq33J04uC6-d9N4_phyjlkM2zdWaDk3cIDx5Cmkls5d9LKeATC1lZ-FcUod0k_iv9D6DQWgAyeQSX-q1XQ99Q25j2aBmvPJl2fxfsKF1iK0fuWgyUg1scbtynKDZTIaff7qPBLjBAQeb_QYaIgmvisDjuveSadmEtwcdd6Fjw9X6rL_QoJx3a88CDe10JZMReYW5c3IwC_LNB40XYTqMxL1eio1W8T-1X3xYoyHPlU2ccjKiEURCccxPCSLOQIlFSNev0LS33TR-X4R25LmKOivsQsFaGpBBjYomHiRigb7L3O8gQvRhTnmyQimHswkQi3xU_ONU9t9iRQnJ00UfyFV-6k4i31V2ZJyTTQ1nT7MyKD--sp3QKUr0QqTLwVi6LZn2IRrKSNcNIpvJA4nOGloKYiwdNXp3RX_c-7xkhvIIE2TiH5ZIp4PIdAUF_B2X0--HNfSlaA1D-pGcHMLWlhr5LyQoK_FEdte2WWGVqUdlzbA4-mUe4_TuXp_Yy0m1D9_WDvjYnYfC_XuSMe8giMYIjMzEYEuBlySAF0OtPfPBFGrwVUMYBThv5RTW8WGNJXm_vN8HjMKOyTs",
+    "method": "GET",
+    "host": "challenges.cloudflare.com",
+    "resource_type": "fetch",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 401,
+    "failure": null,
+    "party": "third",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 9,
+    "time_utc": "2026-11-26T09:34:09.880574+00:00",
+    "url": "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a607e54b9c4ecbde/CqUIWNKBNvRvXOp1_wUR-_v3kI8BsM5CBmBHdZM-rBBo2mXZp91Wr-N4YIve5kl7LeFqJVvqy1cGi9zYplCCBIPx7GY70u_byRRu8PEWiTUFBJolG7GMLDjFARtu2yMbRQ",
+    "method": "GET",
+    "host": "brunhild.challenges.cloudflare.com",
+    "resource_type": "fetch",
+    "query_keys": [],
+    "post_keys": [],
+    "status": null,
+    "failure": "net::ERR_ADDRESS_UNREACHABLE",
+    "party": "third",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 10,
+    "time_utc": "2026-11-26T09:34:10.478619+00:00",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/ci/a607e54b9c4ecbde/1795685649488/CgnDTc9IzsnpmubRFTPYPV5cGcpRC4CRAdRLY-8OqIun8gJ6SgaNTJApveDv1LsyEaob1-4AuWETWRFO0bBvqRls62OnhvE_3NGcTYSt4LgCEwZfwNNUWs81EM3qt4Qonz_XI1TDN8uLyUBbNoBaSTQrmugOI6IMVq70vXHms7wvR8L7XSfIjlYVVSN60o1KN5Geb6x5vXdgJx42D5kfv5a2WUaEbSd4nYhNoSk-m__Dnke__vYw2EAoSAJZNHRexjnJgbFvhUQ0NKptrQaW7hsPSrqFdy3ik_dUbCW37CGtWcZxSedkXj2RuoKwblgXKeqUP8qEOZ3R8MJMrYotkA8NLiu9alzg5WL3Hv2YRQHcCUIbyZh7P5O2-AvutrNY3RA6TDvVaVJHcRprDopuzjVXheL6EyNalvcuNVxbSyq20fXXGI-Y5Xk5n5gMupTwx0nHsNVL5PnWjW3CynjRDVqhhzqYCX0c3iFDadVIcVK1qs5MmZzMSU8iiattbpX0YRMy8OlZ1KLvzu9PDDnBIPf9hG9DaIjloCP_RLIanrBu5wVZLWdnTbkqh7ojGfuLO6pNlb_WAPxvyOulfnoY0Qs",
+    "method": "GET",
+    "host": "challenges.cloudflare.com",
+    "resource_type": "image",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 200,
+    "failure": null,
+    "party": "third",
+    "tracker_list_matches": []
+  },
+  {
+    "id": 11,
+    "time_utc": "2026-11-26T09:34:11.279011+00:00",
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3844902195:1795681215:RhbvefoNNyOJ9XIO-arc_wJZe_-ZSBd1rqlbnZqz7vg/a607e54b9c4ecbde/CqUIWNKBNvRvXOp1_wUR-_v3kI8BsM5CBmBHdZM-rBBo2mXZp91Wr-N4YIve5kl7LeFqJVvqy1cGi9zYplCCBIPx7GY70u_byRRu8PEWiTUFBJolG7GMLDjFARtu2yMbRQ",
+    "method": "POST",
+    "host": "challenges.cloudflare.com",
+    "resource_type": "xhr",
+    "query_keys": [],
+    "post_keys": [],
+    "status": 200,
+    "failure": null,
+    "party": "third",
+    "tracker_list_matches": []
+  }
+]

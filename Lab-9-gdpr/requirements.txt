@@ -1,0 +1,4 @@
+playwright==1.65.2
+tldextract==5.4.0
+matplotlib==3.11.2
+wordcloud==1.9.6

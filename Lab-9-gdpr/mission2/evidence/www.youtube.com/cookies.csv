@@ -1,0 +1,8 @@
+name,domain,path,party,type,expires_utc,remaining_days,value_length,secure,http_only,same_site
+__Secure-YNID,.youtube.com,/,first,persistent,2027-05-25T09:32:14.004269+00:00,179.99982076261054,302,True,True,None
+GPS,.youtube.com,/,first,persistent,2026-11-26T10:02:14.004359+00:00,0.020654096986960482,1,True,True,Lax
+YSC,.youtube.com,/,first,session,,,11,True,True,None
+VISITOR_INFO1_LIVE,.youtube.com,/,first,persistent,2027-05-25T09:32:14.004423+00:00,179.99982076439318,11,True,True,None
+VISITOR_PRIVACY_METADATA,.youtube.com,/,first,persistent,2027-05-25T09:32:14.004442+00:00,179.99982076461393,20,True,True,None
+__Secure-ROLLOUT_TOKEN,.youtube.com,/,first,persistent,2027-05-25T09:32:14.004462+00:00,179.9998207648457,44,True,True,None
+PREF,.youtube.com,/,first,persistent,2027-12-31T09:32:15.577254+00:00,399.9998389684574,20,True,False,Lax

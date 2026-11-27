@@ -1,0 +1,396 @@
+GRC D ETE CT I V E / 26 N OV E M BER 202 6 / TA SK 3 A
+
+Mission 3: Follow the Data
+Nine observed cookies across TryHackMe, YouTube and JavaScript.info. These public pages provide a mix of analytics, preferences and security technologies. Classifications are likely
+purposes supported by vendor documentation, not proven site-specific uses.
+
+Visited site
+
+Cookie / stored domain
+
+Party
+
+tryhackme.com
+
+_fbp
+.tryhackme.com
+
+first-party
+
+tryhackme.com
+
+ajs_anonymous_id
+.tryhackme.com
+
+tryhackme.com
+
+Type / remaining
+lifetime
+
+Likely purpose and source
+
+Potentially identifying?
+
+Persistent
+90.00 days
+
+Advertising
+Meta Pixel browser identification for advertising
+measurement. [S1]
+
+Potentially identifying browser ID; actual value not
+retained.
+
+first-party
+
+Persistent
+365.00 days
+
+Analytics
+Segment anonymous visitor identifier for event
+association. [S2]
+
+Potentially identifying visitor ID. 'Anonymous' in its
+name does not establish anonymisation.
+
+__cf_bm
+.hsforms.net
+
+third-party
+
+Persistent
+0.02 days
+
+Strictly necessary / security (vendor
+classification)
+Cloudflare bot detection for an embedded service.
+[S3]
+
+May include an encrypted session identifier. No proof
+of cross-site identity; value and partition key not
+retained.
+
+www.youtube.com
+
+YSC
+.youtube.com
+
+first-party
+
+Session
+
+Strictly necessary / security (likely)
+Detects spam, fraud and abuse within a browsing
+session. [S4]
+
+Potential session-level linkage; cannot determine
+identifiable content from the inventory.
+
+www.youtube.com
+
+PREF
+.youtube.com
+
+first-party
+
+Persistent
+400.00 days
+
+Preferences
+Stores playback and page preferences. [S4]
+
+Not established as a unique ID; preferences can still
+relate to a user.
+
+www.youtube.com
+
+VISITOR_INFO1_LIVE
+.youtube.com
+
+first-party
+
+Persistent
+180.00 days
+
+Analytics / preferences; possible advertising
+Google documents several uses; exact active
+purpose depends on configuration. [S4]
+
+Potential visitor-level linkage; actual value and active
+use were not inspected.
+
+javascript.info
+
+_ga
+.javascript.info
+
+first-party
+
+Persistent
+400.00 days
+
+Analytics
+GA4 distinguishes visitors using a client identifier.
+[S5]
+
+Potentially identifying client ID; cookie-to-request
+equality cannot be checked without its value.
+
+javascript.info
+
+_ga_2LWB61WGYJ
+.javascript.info
+
+first-party
+
+Persistent
+400.00 days
+
+Analytics
+GA4 property cookie that persists session state.
+[S5]
+
+Potential session linkage with other analytics
+identifiers; actual value not retained.
+
+javascript.info
+
+_GRECAPTCHA
+www.google.com
+
+third-party
+
+Persistent
+180.00 days
+
+Strictly necessary / security (vendor
+classification)
+reCAPTCHA risk analysis. [S6]
+
+Opaque security state may permit linkage; identifiable
+content is unconfirmed.
+
+TA SK 3 B / PAR A ME TER F RE QU EN CIE S
+
+What parameter names appear most often?
+All 967 requests from the final ten-site Mission 2 cohort were examined. The word cloud uses the Python wordcloud library and displays the 80 most frequent eligible names.
+Parameter
+
+Count
+
+v
+
+28
+
+ver
+
+26
+
+gtm
+
+13
+
+id
+
+12
+
+url
+
+11
+
+gcd
+
+11
+
+npa
+
+11
+
+dma
+
+11
+
+frm
+
+11
+
+rcb
+
+11
+
+Counting rule: one occurrence per extracted key occurrence, including repeated query keys and recursively extracted JSON keys. Names retain case; no stop words are removed. 946 eligible occurrences
+cover 379 distinct names (832 query, 114 POST). One URL-shaped query tail is excluded and logged. Figure size reflects frequency, not privacy risk.
+The common names v and ver are consistent with version parameters in many requests; that is context-dependent, not a universal definition. Names such as cid require examination of their destination and
+values. A frequent key is not automatically a tracker or personal data.
+Coverage limitation: the original crawler extracted form-encoded and JSON POST keys. Other encodings, unavailable bodies, headers, WebSockets and raw POST values are absent. An empty post_keys list
+does not establish that a POST had no body.
+Reproduce with: .venv/bin/python mission3.py. Frequencies and per-request provenance are exported as JSON.
+
+TA SK 3 B / T HREE RE QU EST INV ES TIGATION S
+
+Three identifiers with different meanings
+Request IDs refer to the saved requests.json file for the named site. URLs below omit query values. A received response supports contact with the endpoint; it does not prove how the recipient
+used the data.
+
+cid / javascript.info, request 23
+Observed request
+
+Possible meaning
+
+Privacy interpretation
+
+POST https://analytics.google.com/g/collect
+HTTP 204; third-party relative to final page.
+Key in query.
+1 value(s); length(s): [21]; values omitted from report.
+
+Likely GA client identifier, inferred from the /g/collect destination and
+Google's client-ID documentation; the abbreviated wire key is not
+independently documented here. [S7]
+
+Nonempty identifier-like value may associate events with a browser.
+The co-occurring _ga cookie supports this interpretation, but value
+equality and persistence were not verified.
+
+Observed request
+
+Possible meaning
+
+Privacy interpretation
+
+POST https://tryhackme.com/api/v2/analytics/anonymous-pageview
+HTTP 200; first-party relative to final page.
+Key in POST body.
+Key recorded; raw POST body and values were not retained.
+Nonempty content cannot be established.
+
+Likely a pseudonymous visitor identifier on the site's anonymouspage-view endpoint. Segment uses this spelling, but the first-party
+endpoint's implementation is not proven to be Segment. [S8]
+
+The POST field names include anonymousId and device_id. Keys
+alone do not prove nonempty identifiers, identity or linkage to a
+person.
+
+Observed request
+
+Possible meaning
+
+Privacy interpretation
+
+GET
+https://login.microsoftonline.com/common/oauth2/v2.0/authorize
+HTTP 200; first-party relative to final page.
+Key in query.
+1 value(s); length(s): [36]; values omitted from report.
+
+Microsoft documents this as the registered application ID in an OAuth
+authorization request. [S9]
+
+An application identifier is not, by itself, a personal identifier. Other
+fields and network metadata can still involve personal data; no login
+was performed.
+
+anonymousId / tryhackme.com, request 162
+
+client_id / outlook.office.com, request 22
+
+The word "anonymous" does not prove anonymisation. Conversely, an ID can identify an application rather than a person. We cannot join anonymousId, cid or any cookie value across systems because the
+necessary values were not retained.
+
+TA SK 3 C / E VI DEN C E -B ASE D AS SE SS ME NT
+
+Two observations for further audit
+1. Advertising-related cookie before any recorded consent action
+
+Potential issue
+
+Technical evidence. TryHackMe's fresh context stored first-party _fbp with about 90 days remaining. The crawl metadata records consent_action=none and login=false. The saved page text shows Cookie
+Settings and Allow All. The cookie value was not retained, and its exact write time was not captured.
+Possible processing. A browser identifier could support advertising measurement and association of visits. Meta's documentation supports the cookie's likely role; this capture does not prove that its value was
+sent to Meta.
+Relevant requirements. GDPR Arts. 4(1), 5(1)(a), 6 and 12-13; Arts. 4(11) and 7 if consent is relied on. Device-access consent must also be assessed under applicable ePrivacy/national law.
+Evidence still needed. Verify visitor location and legal applicability, exact cookie-write timing, consent configuration, vendor requests and values, actual purpose, lawful basis, retention and notices. Repeat
+comparable fresh-profile no-choice, reject and accept visits in the applicable jurisdiction. No rejection experiment was performed here.
+Control to consider. If consent is required, gate the relevant tags until a valid choice and verify rejection and withdrawal. Document vendor purposes and retention.
+References: [S1] [S10] [S11]
+
+2. Identifier-named fields in a first-party analytics POST
+
+Inconclusive
+
+Technical evidence. TryHackMe request 162 was POST /api/v2/analytics/anonymous-page-view and received HTTP 200. Extracted body keys include anonymousId and device_id. The inventory also contains
+ajs_anonymous_id, but no body or cookie values were retained.
+Possible processing. Potential association of page views with a browser or device. A field called anonymousId can be pseudonymous rather than anonymous. It is unknown whether these particular fields
+were empty or matched the cookie.
+Relevant requirements. GDPR Art. 4(1) concerns identifiability; Arts. 5(1)(a), 6 and 12-13 concern lawful and transparent processing. Consent validity matters if consent is the claimed basis.
+Evidence still needed. Inspect a controlled capture of the field values, test persistence and cookie linkage, and review server-side uses, recipient access, retention, purposes and the applicable lawful basis.
+HTTP 200 alone does not prove storage or profiling.
+Control to consider. Minimize analytics identifiers and define retention. Explain any visitor linkage accurately in the notice; verify that implementation matches its stated basis.
+References: [S2] [S8] [S10]
+
+Does detecting personal data automatically prove a GDPR violation? No. Personal-data processing can be lawful. Assess applicability, purposes, legal basis, transparency, necessity and safeguards.
+Consent is not the only legal basis; device access has separate ePrivacy/national requirements. Here, some observations identify only keys or likely cookie roles, so they do not even conclusively establish
+identifiable personal data in the captured values. [S10] [S11]
+
+S OURCES / ME T HOD / LIM ITATIONS
+
+Traceable evidence and references
+Vendor references were checked on 26 November 2026. The report reuses Mission 2 evidence without revisiting the sites. Sources describe typical behavior; the site's actual configuration remains a separate
+audit question.
+S1. Meta: fbp and fbc parameters
+
+S7. Google Analytics: data collection
+
+https://developers.facebook.com/documentation/ads-commerce/conversions-api/parameters/fbp-and-fbc
+
+https://support.google.com/analytics/answer/11593727?hl=en
+
+S2. Twilio: client-side persistence in Analytics.js
+
+S8. Twilio: managing identity in Analytics.js
+
+https://www.twilio.com/docs/segment/connections/sources/catalog/libraries/website/javascript/cookie-validity-update
+
+https://www.twilio.com/docs/segment/connections/sources/catalog/libraries/website/javascript/identity
+
+S3. Cloudflare: cookies
+
+S9. Microsoft: OAuth authorization code flow
+
+https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/
+
+https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow
+
+S4. Google: how cookies are used
+
+S10. GDPR, Regulation (EU) 2016/679
+
+https://policies.google.com/technologies/cookies?hl=en
+
+https://eur-lex.europa.eu/eli/reg/2016/679/
+
+S5. Google Analytics: GA4 cookie usage
+
+S11. European Data Protection Board: FAQ
+
+https://support.google.com/analytics/answer/11397207?hl=en
+
+https://www.edpb.europa.eu/contact/frequently-asked-questions_en
+
+S6. Google: reCAPTCHA FAQ
+https://developers.google.com/recaptcha/docs/faq
+
+Observation conditions
+Chromium 159.0.8154.6; Playwright 1.65.2; fresh headless contexts; en-US; Africa/Casablanca timezone; 1365 x 768 viewport; 15 seconds after DOM load; service workers blocked. No sign-in or consentbutton interaction. Network location was not independently verified. No rejection/acceptance comparison was performed.
+LinkedIn's challenge and Canvas/Outlook login pages remain in the ten-site parameter corpus. The cookie case studies use three public pages. The snapshot cannot prove server-side use, legal applicability,
+notice contradictions, valid consent, or absence of unobserved tracking. Privacy notices were not comprehensively audited in this mission.
+Lifetimes are measured remaining expiry, not vendor defaults. Cookie values were not saved; length alone does not establish uniqueness or personal data. First/third party uses registrable domains.
+Security classification does not by itself establish a legal consent exemption. Partition attributes were not retained.
+
+Evidence: the three sites' cookies.json inventories under mission2/evidence. Full expiry timestamps and source links are retained in cookie_investigation.json.
+
+Evidence index
+Cookie rows: mission2/evidence/[site]/cookies.json. Request rows: javascript.info id 23; tryhackme.com id 162; outlook.office.com id 22. Consent-action evidence: tryhackme.com/metadata.json and
+page_text.txt. JSON exports in mission3 retain all selections, source URLs, counts and SHA-256 hashes of input evidence.
+
+

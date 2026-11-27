@@ -1,0 +1,72 @@
+[
+  {
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/",
+    "group": "daily_use",
+    "tranco_rank": 16,
+    "rank_domain": "linkedin.com"
+  },
+  {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/",
+    "group": "daily_use",
+    "tranco_rank": 10,
+    "rank_domain": "youtube.com"
+  },
+  {
+    "name": "Canvas UM6P",
+    "url": "https://um6p.instructure.com/",
+    "group": "daily_use",
+    "tranco_rank": 794,
+    "rank_domain": "instructure.com"
+  },
+  {
+    "name": "TryHackMe",
+    "url": "https://tryhackme.com/",
+    "group": "daily_use",
+    "tranco_rank": 26636,
+    "rank_domain": "tryhackme.com"
+  },
+  {
+    "name": "Outlook School",
+    "url": "https://outlook.office.com/",
+    "group": "daily_use",
+    "tranco_rank": 25,
+    "rank_domain": "office.com"
+  },
+  {
+    "name": "CSS-Tricks",
+    "url": "https://css-tricks.com/",
+    "group": "tranco_comparison",
+    "tranco_rank": 10592,
+    "rank_domain": "css-tricks.com"
+  },
+  {
+    "name": "roadmap.sh",
+    "url": "https://roadmap.sh/",
+    "group": "tranco_comparison",
+    "tranco_rank": 51310,
+    "rank_domain": "roadmap.sh"
+  },
+  {
+    "name": "Exercism",
+    "url": "https://exercism.org/",
+    "group": "tranco_comparison",
+    "tranco_rank": 55462,
+    "rank_domain": "exercism.org"
+  },
+  {
+    "name": "JavaScript.info",
+    "url": "https://javascript.info/",
+    "group": "tranco_comparison",
+    "tranco_rank": 52432,
+    "rank_domain": "javascript.info"
+  },
+  {
+    "name": "Standard Ebooks",
+    "url": "https://standardebooks.org/",
+    "group": "tranco_comparison",
+    "tranco_rank": 64426,
+    "rank_domain": "standardebooks.org"
+  }
+]
